@@ -4,6 +4,6 @@
 $ sudo apt install python3-pip
 $ git clone https://github.com/codaone/dexbot
 $ cd dexbot    
-$ make install 
+$ make install-user
 $ python3 app.py
 ```
