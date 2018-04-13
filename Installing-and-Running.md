@@ -8,9 +8,8 @@ $ cd dexbot
 $ make install-user
 ```
 ## Running
-```
-$ python3 app.py
-```
+`$ python3 dexbot/gui.py` or python3 dexbot/cli.py`
+
 
 ## Updating
 Assuming you are on master branch:
