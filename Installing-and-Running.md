@@ -21,3 +21,6 @@ $ git pull
 $ make install-user
 ```
 If git complains that it will overwrite app.py, command it to `git pull app.py` and try again
+
+## Troubleshooting
+Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
