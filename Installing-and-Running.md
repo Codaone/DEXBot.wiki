@@ -4,12 +4,14 @@
 ```
 $ sudo apt install python3-pip python3-setuptools python3-dev python3-wheel libssl-dev
 $ git clone https://github.com/codaone/dexbot
-$ cd dexbot 
-$ git checkout 0.1.12   
+$ cd dexbot   
 $ make install-user
 ```
 ## Running
-`$ python3 app.py`
+`$ dexbot-gui`
+The bot writes a log file in the same working directory. You can watch it's output with: `tail -f dexbot.log`
+
+A local API node can be configured in `~/.config/dexbot/config.yml`.
 
 
 ## Updating
