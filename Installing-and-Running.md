@@ -2,7 +2,7 @@
 
 ## Installation
 ```
-$ sudo apt install python3-pip python3-setuptools python3-dev python3-wheel libssl-dev
+$ sudo apt install python3-pip python3-setuptools python3-dev python3-wheel libssl-dev pyqt5-dev-tools
 $ git clone https://github.com/codaone/dexbot
 $ cd dexbot   
 $ make install-user
