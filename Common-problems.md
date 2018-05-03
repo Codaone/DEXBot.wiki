@@ -1,4 +1,4 @@
-# Checklist
+## Checklist
 - [ ] Did you use active private key, not wallet password, when creating Worker
 - [ ] Did you use a separate account for each Worker
 - [ ] Did you write the whole asset name with prefix (BRIDGE.LTC, OPEN.ETH, BTS, USD, STEALTH, etc)
@@ -6,7 +6,7 @@
 - [ ] Does the account have some BTS for fee's
 - [ ] Did you press the green play button to make the Worker actually work
 
-# Installation problems
+## Installation problems
 Nothing here yet
 
 
