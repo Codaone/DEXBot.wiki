@@ -16,6 +16,8 @@ A local API node can be configured in `~/.config/dexbot/config.yml`.
 
 You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
 
+Use your "private key" not your web password for Crypto-Bridge for the worker privkey. You can find it in the public/private key viewer.
+
 
 ## Updating
 Assuming you are on master branch:
