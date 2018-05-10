@@ -14,6 +14,8 @@ The bot writes a log file in the same working directory. You can watch it's outp
 
 A local API node can be configured in `~/.config/dexbot/config.yml`.
 
+You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
+
 
 ## Updating
 Assuming you are on master branch:
