@@ -8,11 +8,11 @@ Each parameter can be acquired by a few different means. In the future additiona
 - [ ] **If you choose Relative Order Size**, the [center price will automatically be offset according to your account balances](https://github.com/Codaone/DEXBot/wiki/Center-Price-Offset-Based-on-Asset-Balances) and defined _Spread_. The offset center price is `center_price * ( 1 + ( spread * imbalance ))`, where _imbalance_ means how well your assets are balanced on a scale from -1 to +1. This method is to be made optional in the near future.
 
 ### Spread
-- [ ] **Fixed Spread:** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
+- [ ] **[Fixed Spread]():** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
 
 ### Order Size
-- [ ] **Fixed Order Size:** Order size in _Quote Asset_, for both buy and sell orders.
-- [ ] **Relative Order Size:** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
+- [ ] **[Fixed Order Size]():** Order size in _Quote Asset_, for both buy and sell orders.
+- [ ] **[Relative Order Size]():** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
 
 ## When and how to use this strategy
 This strategy is suitable for markets where there is sufficient activity and enough participants for it to be hard to manipulate. It is also important that sufficient price discovery has already happened, so the market doesn't fluctuate too much.
