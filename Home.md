@@ -9,7 +9,7 @@ Since the bot is funded by the community as a whole the included strategies shou
 The bot doesn't have to be running non-stop. The placed orders will remain on the books, and once online again the bot will update orders according to strategy. This is intentional, so that any user can make use of the bot on their own laptop.
 
 # Usage
-At this point the bot contains a simple strategy, which places buy- and sell-orders at a user-defined spread and center-price. It is suitable for stable markets like FIAT:FIAT, and similar IOU's from different gateways. Version 0.0.1 is limited to one strategy at a time.
+At this point the bot contains one strategy [Relative Orders](), which places a buy order below, and sell order above the supposed center price. It is suitable for established and active markets with enough participants. In inactive and low-participance markets the bot will pretty surely make losses.
 
 # Contributing
 ## Request a feature
