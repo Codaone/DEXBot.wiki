@@ -11,10 +11,14 @@ Each parameter can be acquired by a few different means. In the future additiona
 - [ ] **[Fixed Spread](https://github.com/Codaone/DEXBot/wiki/Fixed-Spread):** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
 
 ### Order Size
-- [ ] **[Fixed Order Size]():** Order size in _Quote Asset_, for both buy and sell orders.
+- [ ] **[Fixed Order Size](https://github.com/Codaone/DEXBot/wiki/Fixed-Order-Size):** Order size in _Quote Asset_, for both buy and sell orders.
 - [ ] **[Relative Order Size]():** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
 
 ## When and how to use this strategy
-This strategy is suitable for markets where there is sufficient activity and enough participants for it to be hard to manipulate. It is also important that sufficient price discovery has already happened, so the market doesn't fluctuate too much.
+This strategy is suitable for markets where there is sufficient activity and enough participants for it to be hard to manipulate. It is also important that sufficient price discovery has already happened, so the market doesn't fluctuate too much. For new and/or fluctuating markets, [Staggered Orders]() is a much better choice.
+
+For maximal profit opposite orders need to be similar in size. Your profit is determined by the smaller of the orders. You need to look for values that give you the best combination of a spread as large as possible, and as many filled orders as possible. The market activity in question limits both. In active markets you get lots of filled orders, and the spreads are small. In inactive markets the spreads are large, but filled orders only few.
 
 It is wise to start by experimenting with conservative parameters, like a 10-20% spread and 1-10% relative order size, and see if it makes any trades and any profit. Then gradually adjust values to more aggressive.
+
+Be especially careful with _Relative Order Size_ and _Center Price Offset based on asset imbalance_. They will easily make you lose money.
