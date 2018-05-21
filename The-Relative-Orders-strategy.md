@@ -3,13 +3,13 @@ This strategy places a buy order below the center price and a sell order above t
 ## Configuration options
 Each parameter can be acquired by a few different means. In the future additional means will be added, enabling a huge amount of possible configuration combinations, from which to choose and experiment with. Here are the existing ones by category:
 ### Center Price
-- [] **Fixed Center Price:** You can input any price value for _Quote asset_, which the bot will respect.
-- [] **Dynamic Center Price:** The bot will calculate the center price from the highest bid and lowest ask from the market, and update every time an order is completely filled
-- [] **If you choose Relative Order Size**, the center price will automatically be offset according to your account balances and defined _Spread_. The offset center price is `center_price * ( 1 + ( spread * imbalance ))`, where _imbalance_ means how well your assets are balanced on a scale from -1 to +1. This method is to be made optional in the near future.
+- [ ] **Fixed Center Price:** You can input any price value for _Quote asset_, which the bot will respect.
+- [ ] **Dynamic Center Price:** The bot will calculate the center price from the highest bid and lowest ask from the market, and update every time an order is completely filled
+- [ ] **If you choose Relative Order Size**, the center price will automatically be offset according to your account balances and defined _Spread_. The offset center price is `center_price * ( 1 + ( spread * imbalance ))`, where _imbalance_ means how well your assets are balanced on a scale from -1 to +1. This method is to be made optional in the near future.
 
 ### Spread
-- [] **Fixed Spread:** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
+- [ ] **Fixed Spread:** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
 
 ### Order Size
-- [] **Fixed Order Size:** Order size in _Quote Asset_, for both buy and sell orders.
-- [] **Relative Order Size:** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
+- [ ] **Fixed Order Size:** Order size in _Quote Asset_, for both buy and sell orders.
+- [ ] **Relative Order Size:** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
