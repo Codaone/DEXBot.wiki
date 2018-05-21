@@ -13,3 +13,8 @@ Each parameter can be acquired by a few different means. In the future additiona
 ### Order Size
 - [ ] **Fixed Order Size:** Order size in _Quote Asset_, for both buy and sell orders.
 - [ ] **Relative Order Size:** Order size relative to how much of the asset you have. 10% means it will allocate 10% of the _Base asset_ you have, and 10% of the _Quote asset you have.
+
+## When and how to use this strategy
+This strategy is suitable for markets where there is sufficient activity and enough participants for it to be hard to manipulate. It is also important that sufficient price discovery has already happened, so the market doesn't fluctuate too much.
+
+It is wise to start by experimenting with conservative parameters, like a 10-20% spread and 1-10% relative order size, and see if it makes any trades and any profit. Then gradually adjust values to more aggressive.
