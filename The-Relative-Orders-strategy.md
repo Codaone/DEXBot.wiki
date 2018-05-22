@@ -1,5 +1,8 @@
 This strategy places a buy order below the center price and a sell order above the center price. When both orders fill, the account will have a little more of both assets, as it will have sold for more than it bought. The strategy adds liquidity close to the current price, and so serves traders wanting to buy or sell right now with as little slippage as possible.
 
+This strategy practically requires the bot to be online constantly. If you run the bot on a laptop, consider the 
+[Staggered Orders strategy](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy).
+
 ## Configuration options
 Each parameter can be acquired by a few different means. In the future additional means will be added, enabling a huge amount of possible configuration combinations, from which to choose and experiment with. Here are the existing ones by category:
 ### Center Price
