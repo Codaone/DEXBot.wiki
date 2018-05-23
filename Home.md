@@ -11,7 +11,7 @@ The bot doesn't have to be running non-stop. The placed orders will remain on th
 # Usage
 At this point the bot contains two strategies:
 * **[Relative Orders](https://github.com/Codaone/DEXBot/wiki/The-Relative-Orders-strategy)**, which places a buy order below, and sell order above the supposed center price. It is suitable for established and active markets with enough participants. In inactive and low-participance markets the bot will pretty surely make losses.
-* **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy), which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset.
+* **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset.
 
 # Contributing
 ## Request a feature
