@@ -15,7 +15,7 @@ Tested on Ubuntu 16.04 LTS, but should work on other debian based distros also
 Copy paste the following commands into the terminal and press enter, one line at a time. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
 $ sudo apt-get install build-essential autoconf libtool pkg-config python-opengl python-imaging python-pyrex python-pyside.qtopengl idle-python2.7 qt4-dev-tools qt4-designer libqtgui4 libqtcore4 libqt4-xml libqt4-test libqt4-script libqt4-network libqt4-dbus python-qt4 python-qt4-gl libgle3 python-dev libssl-dev
-$ git clone https://github.com/Codaone/DEXBot.git
+$ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
