@@ -8,7 +8,7 @@ Each parameter can be acquired by a few different means. In the future additiona
 ### Center Price
 - [ ] **[Fixed Center Price](https://github.com/Codaone/DEXBot/wiki/Fixed-Center-Price):** You can input any price value for _Quote asset_, which the bot will respect.
 - [ ] **[Dynamic Center Price](https://github.com/Codaone/DEXBot/wiki/Dynamic-Center-Price):** The bot will calculate the center price from the highest bid and lowest ask from the market, and update every time an order is completely filled
-- [ ] **If you choose Relative Order Size**, the [center price will automatically be offset according to your account balances](https://github.com/Codaone/DEXBot/wiki/Center-Price-Offset-Based-on-Asset-Balances) and defined _Spread_. The offset center price is `center_price * ( 1 + ( spread * imbalance ))`, where _imbalance_ means how well your assets are balanced on a scale from -1 to +1. This method is to be made optional in the near future.
+- [ ] **[Center Price Offset based on asset balances](https://github.com/Codaone/DEXBot/wiki/Center-Price-Offset-Based-on-Asset-Balances):** This will move your center price up or down based on your asset balances and defined _Spread_. This helps keep your assets and order sizes balanced, and also helps coping with trending prices.
 
 ### Spread
 - [ ] **[Fixed Spread](https://github.com/Codaone/DEXBot/wiki/Fixed-Spread):** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
@@ -24,4 +24,4 @@ For maximal profit opposite orders need to be similar in size. Your profit is de
 
 It is wise to start by experimenting with conservative parameters, like a 10-20% spread and 1-10% relative order size, and see if it makes any trades and any profit. Then gradually adjust values to more aggressive.
 
-Be especially careful with _Relative Order Size_ and _Center Price Offset based on asset imbalance_. They will easily make you lose money.
+Please note that if you start the strategy one-sided, it will aggressively try to balance your portfolio. It shouldn't buy at stupid prices though. In any case, it might be better to manually aquire some of the other asset before starting the bot.
