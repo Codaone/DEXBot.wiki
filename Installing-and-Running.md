@@ -53,7 +53,9 @@ Use your "private key" not your web password for Crypto-Bridge for the worker pr
 
 ## Updating
 Assuming you are on master branch:
+
 ```
+$ cd ~/dexbot
 $ git pull
 $ make install-user
 ```
