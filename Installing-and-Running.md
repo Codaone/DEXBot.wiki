@@ -18,7 +18,7 @@ Bring up a terminal with Control-Alt-T.
 
 Copy paste the following commands into the terminal and press enter, one line at a time. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
-$ sudo apt-get install build-essential libssl-dev python3-pip python3-dev git
+$ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
