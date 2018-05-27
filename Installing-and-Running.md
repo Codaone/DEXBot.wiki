@@ -10,18 +10,37 @@ You can either download a [package](https://github.com/Codaone/DEXBot/releases) 
 
 
 # Linux
-Tested on Ubuntu 16.04 LTS, but should work on other debian based distros also
+Tested on Ubuntu 16.04 LTS, but should work on other debian based distros of similar age .Ubuntu 14.04 is too old.
+
 ## Installation
+
+Bring up a terminal with Control-Alt-T.
+
 Copy paste the following commands into the terminal and press enter, one line at a time. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
-$ sudo apt-get install build-essential autoconf libtool pkg-config python-opengl python-imaging python-pyrex python-pyside.qtopengl idle-python2.7 qt4-dev-tools qt4-designer libqtgui4 libqtcore4 libqt4-xml libqt4-test libqt4-script libqt4-network libqt4-dbus python-qt4 python-qt4-gl libgle3 python-dev libssl-dev
+$ sudo apt-get install build-essential libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
+
+### Missing packages
+
+On some Ubuntu systems, it will complain about missing packages: you first need to make sure you have the universe repository:
+
+```
+$ sudo apt-get install -y software-properties-common
+$ sudo add-apt-repository universe
+```
+
+NOTE: you don’t need to upgrade the system: the issue here is about the _range_ of packages available, not how new/old they are.
+
 ## Running
+
 Type the following command (without the $-sign) and press enter.
-`$ dexbot-gui` for GUI or `dexbot-cli run` for CLI
+```
+$ dexbot-gui
+```
 
 The bot writes a log file in the same working directory. If you are running the gui you can watch the output with: `tail -f dexbot.log` (write in a separate cli and press enter)
 
