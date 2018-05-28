@@ -24,6 +24,8 @@ $ cd dexbot
 $ make install-user
 ```
 
+If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (that includes the dot)
+
 ### Missing packages
 
 On some Ubuntu systems, it will complain about missing packages: you first need to make sure you have the universe repository:
