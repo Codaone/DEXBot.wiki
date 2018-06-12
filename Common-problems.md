@@ -36,11 +36,13 @@ In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force 
 Sometimes you can solve problems by starting fresh, that is, by removing the files that hold the keys and configuration.
 
 #### Windows
-**Wallet:** `C:\Users<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
-**DEXBot storage:** `C:\Users<user>\AppData\Local\Codaone\dexbot\dexbot.sqlite` (I must verify this)
-**DEXBot config:** ``
+
+- **Wallet:** `C:\Users<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
+- **DEXBot storage:** `C:\Users<user>\AppData\Local\Codaone\dexbot\dexbot.sqlite` (I must verify this)
+- **DEXBot config:** ``
 
 #### Linux
-**Wallet:** `.local/share/bitshares/bitshares.sqlite`
-**DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
-**DEXBot config:** `.config/dexbot/config.yml`
+
+- **Wallet:** `.local/share/bitshares/bitshares.sqlite`
+- **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
+- **DEXBot config:** `.config/dexbot/config.yml`
