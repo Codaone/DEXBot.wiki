@@ -31,3 +31,16 @@ workers: {}
 
 #### Unknown order type
 In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
+
+## File locations
+Sometimes you can solve problems by starting fresh, that is, by removing the files that hold the keys and configuration.
+
+#### Windows
+**Wallet:** `C:\Users<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
+**DEXBot storage:** `C:\Users<user>\AppData\Local\Codaone\dexbot\dexbot.sqlite` (I must verify this)
+**DEXBot config:** ``
+
+#### Linux
+**Wallet:** `.local/share/bitshares/bitshares.sqlite`
+**DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
+**DEXBot config:** `.config/dexbot/config.yml`
