@@ -46,3 +46,6 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 - **Wallet:** `.local/share/bitshares/bitshares.sqlite`
 - **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
 - **DEXBot config:** `.config/dexbot/config.yml`
+
+#### OSX
+Yet to be discovered. Please report if you locate them
