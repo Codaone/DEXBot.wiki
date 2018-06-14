@@ -6,16 +6,11 @@
 - [ ] Does the account have some BTS for fee's
 - [ ] Did you press the green play button to make the Worker actually work
 
-## Installation problems
-Nothing here yet
-
-
-## Bot doesn't place orders
-### Signature / key problems
+## Signature / key problems
 * Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
 * If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero.
 
-### Missing config.yml
+## Missing config.yml
 If the last line of the error message in the terminal is this:
 ```
 TypeError: 'NoneType' object is not subscriptable
@@ -26,10 +21,14 @@ node: wss://bitshares.openledger.info/ws
 workers: {}
 ```
 
-## Crashes
-### DEXBot GUI freezes and no orders are created
+## Node connection problems
+Change the node defined in config.yml. See file location below.
+See what node gives you the lowest latency in the DEX, and copy it into the config file.
 
-#### Unknown order type
+## DEXBot GUI freezes and no orders are created
+Restart bot
+
+## Unknown order type
 In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
 
 ## File locations
