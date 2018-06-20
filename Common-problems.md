@@ -34,17 +34,37 @@ In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force 
 ## File locations
 Sometimes you can solve problems by starting fresh, that is, by removing the files that hold the keys and configuration.
 
-#### Windows
+### Windows
 
-- **Wallet:** `C:\Users<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
-- **DEXBot storage:** `C:\Users<user>\AppData\Local\Codaone\dexbot\dexbot.sqlite` (I must verify this)
-- **DEXBot config:** ``
+#### DEXBot 
+- **DEXBot config:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\config.yml`
+- **DEXBot log:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.log`
+- **DEXBot storage:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.sqlite`
+- **Orders history:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\history.csv`
 
-#### Linux
+#### Bitshares
+- **Wallet:** `C:\Users\<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
 
-- **Wallet:** `.local/share/bitshares/bitshares.sqlite`
-- **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
+### Linux
+
+#### DEXBot 
 - **DEXBot config:** `.config/dexbot/config.yml`
+- **DEXBot log:** `.local/share/dexbot/dexbot.log`
+- **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
+- **Orders history:** `.local/share/dexbot/history.csv`
 
-#### OSX
+#### Bitshares
+- **Wallet:** `.local/share/bitshares/bitshares.sqlite`
+
+### OSX
+
 Yet to be discovered. Please report if you locate them
+
+#### DEXBot 
+- **DEXBot config:** ``
+- **DEXBot log:** ``
+- **DEXBot storage:** ``
+- **Orders history:** ``
+
+#### Bitshares
+- **Wallet:** ``
