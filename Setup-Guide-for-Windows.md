@@ -4,12 +4,47 @@ You can either download a [package](https://github.com/Codaone/DEXBot/releases) 
 
 Supported Windows versions: 7, 8.1 and 10
 
-## Installation
+## Installation using package
 1. Download the latest release zip file 
 2. Extract the file into your folder of choice 
 
-## Running
+## Installation using Git
+This method of installation is for advanced users only and requires external tools to be installed.
+- [Git](https://git-scm.com/downloads)
+- [Python 3.5.2](https://www.python.org/downloads/release/python-352/) or newer
+- [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017)
+
+Open run with WIN + R. Type cmd and press Enter to open Windows terminal.
+
+1. Copy and paste the following commands one line at a time into the terminal and press Enter. 
+```
+git clone https://github.com/Codaone/DEXBot.git dexbot
+cd dexbot
+```
+2. Create virtualenv. (This step is not required if Visual Studio build tools are working correctly.)
+```
+pip install virtualenv
+virtualenv venv
+venv\Scripts\activate
+```
+3. Install requirements and build the project.
+```
+pip install -r requirements.txt
+python setup.py build
+python setup.py install
+```
+
+## Running with executable
 1. Double click either dexbot-cli.exe or dexbot-gui.exe
+
+## Running using Git setup
+Run GUI with command `dexbot-gui` or `python gui.py`
+
+OR
+
+Run CLI with command `dexbot-cli` or `python cli.py run`
+
+NOTE: If you completed step 2, remember to activate virtualenv each time before running the bot.
 
 ## Updating
 1. Remove the old version (no need to delete config and database files)
