@@ -4,14 +4,14 @@ You can either download a [package](https://github.com/Codaone/DEXBot/releases) 
 
 Supported Windows versions: 7, 8.1 and 10
 
-## Installing
+## Installation
 1. Download the latest release zip file 
 2. Extract the file into your folder of choice 
 
 ## Running
 1. Double click either dexbot-cli.exe or dexbot-gui.exe
 
-## Upgrading
+## Updating
 1. Remove the old version (no need to delete config and database files)
 2. Repeat installation process
 
