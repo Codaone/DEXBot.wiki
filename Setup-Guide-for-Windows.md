@@ -4,11 +4,22 @@ You can either download a [package](https://github.com/Codaone/DEXBot/releases) 
 
 Supported Windows versions: 7, 8.1 and 10
 
-## Installation using package
+# Using package
+
+## Installation
 1. Download the latest release zip file 
 2. Extract the file into your folder of choice 
 
-## Installation using Git
+## Running
+1. Double click either dexbot-cli.exe or dexbot-gui.exe
+
+## Updating
+1. Remove the old version (no need to delete config and database files)
+2. Repeat installation process
+
+# Using Git 
+
+## Installation
 This method of installation is for advanced users only and requires external tools to be installed.
 - [Git](https://git-scm.com/downloads)
 - [Python 3.5.2](https://www.python.org/downloads/release/python-352/) or newer
@@ -33,11 +44,13 @@ pip install -r requirements.txt
 python setup.py build
 python setup.py install
 ```
+In case you have 'make' installed
 
-## Running with executable
-1. Double click either dexbot-cli.exe or dexbot-gui.exe
-
-## Running using Git setup
+```
+make install-user
+```
+NOTE: If installation gives an error when using make, try doing it with first method. (Same with updating.)
+## Running
 Run GUI with command `dexbot-gui` or `python gui.py`
 
 OR
@@ -47,8 +60,19 @@ Run CLI with command `dexbot-cli` or `python cli.py run`
 NOTE: If you completed step 2, remember to activate virtualenv each time before running the bot.
 
 ## Updating
-1. Remove the old version (no need to delete config and database files)
-2. Repeat installation process
+Assuming you are on master branch and inside the dexbot folder:
+```
+git pull
+python setup.py build
+python setup.py install
+```
+
+In case you have 'make' installed updating can be done inside the dexbot folder
+
+```
+git pull
+make install-user
+```
 
 ## Troubleshooting
 
