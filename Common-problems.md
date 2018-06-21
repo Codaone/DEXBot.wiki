@@ -42,7 +42,7 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 - **DEXBot storage:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.sqlite`
 - **Orders history:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\history.csv`
 
-#### Bitshares
+#### Uptick
 - **Wallet:** `C:\Users\<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
 
 ### Linux
@@ -53,7 +53,7 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 - **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
 - **Orders history:** `.local/share/dexbot/history.csv`
 
-#### Bitshares
+#### Uptick
 - **Wallet:** `.local/share/bitshares/bitshares.sqlite`
 
 ### OSX
@@ -66,5 +66,5 @@ Yet to be discovered. Please report if you locate them
 - **DEXBot storage:** ``
 - **Orders history:** ``
 
-#### Bitshares
+#### Uptick
 - **Wallet:** ``
