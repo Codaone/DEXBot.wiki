@@ -4,7 +4,7 @@
 - [ ] Did you write the whole asset name with prefix (BRIDGE.LTC, OPEN.ETH, BTS, USD, STEALTH, etc)
 - [ ] Did you make sure the account holds both the assets to be traded
 - [ ] Does the account have some BTS for fee's
-- [ ] Did you press the green play button to make the Worker actually work
+- [ ] Did you toggle the TURN WORKER ON/OFF button to make the Worker actually work
 
 ## Signature / key problems
 * Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
