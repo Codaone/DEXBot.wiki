@@ -61,8 +61,9 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 Yet to be discovered. Please report if you locate them
 
 #### DEXBot 
-- **DEXBot config:** ``
-- **DEXBot log:** ``
+DEXBot log: dexbot.log in the same repository as Makefile
+- **DEXBot config:** `~/Library/Application Support/dexbot/config.yml`
+- **DEXBot log:** `dexbot.log` in the same folder as Makefile
 - **DEXBot storage:** ``
 - **Orders history:** ``
 
