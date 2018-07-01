@@ -58,14 +58,12 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 
 ### OSX
 
-Yet to be discovered. Please report if you locate them
-
 #### DEXBot 
 DEXBot log: dexbot.log in the same repository as Makefile
 - **DEXBot config:** `~/Library/Application Support/dexbot/config.yml`
-- **DEXBot log:** `dexbot.log` in the same folder as Makefile
-- **DEXBot storage:** ``
-- **Orders history:** ``
+- **DEXBot log:** `dexbot.log` in the working directory (if you start dexbot from cli)
+- **DEXBot storage:** `~/Library/Application Support/dexbot/dexbot.sqlite`
+- **Orders history:** `~/Library/Application Support/dexbot/orders.csv`
 
 #### Uptick
-- **Wallet:** ``
+- **Wallet:** `~/Library/Application Support/bitshares/bitshares.sqlite`
