@@ -5,6 +5,14 @@
 - [ ] Did you make sure the account holds both the assets to be traded
 - [ ] Does the account have some BTS for fee's
 - [ ] Did you toggle the TURN WORKER ON/OFF button to make the Worker actually work
+- [ ] Is your computer clock synchronized
+
+## Clock problem
+If you get the following message at the end of an error message:
+```
+bitsharesapi.exceptions.UnhandledRPCError: Assert Exception: now <= trx.expiration
+```
+Sync your computer's clock. It should fix the error.
 
 ## Signature / key problems
 * Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
