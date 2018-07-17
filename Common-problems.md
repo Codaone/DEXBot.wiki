@@ -20,6 +20,7 @@ Sync your computer's clock. It should fix the error.
 ## Missing config.yml
 If the last line of the error message in the terminal is this:
 > TypeError: 'NoneType' object is not subscriptable
+
 The `~/.config/dexbot/config.yml` might be empty or missing. If it's missing create it and paste the following into it:
 ```
 node: wss://bitshares.openledger.info/ws
