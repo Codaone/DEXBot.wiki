@@ -9,20 +9,17 @@
 
 ## Clock problem
 If you get the following message at the end of an error message:
-```
-bitsharesapi.exceptions.UnhandledRPCError: Assert Exception: now <= trx.expiration
-```
+> bitsharesapi.exceptions.UnhandledRPCError: Assert Exception: now <= trx.expiration
 Sync your computer's clock. It should fix the error.
 
 ## Signature / key problems
+> base58CheckDecode
 * Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
 * If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero.
 
 ## Missing config.yml
 If the last line of the error message in the terminal is this:
-```
-TypeError: 'NoneType' object is not subscriptable
-```
+> TypeError: 'NoneType' object is not subscriptable
 The `~/.config/dexbot/config.yml` might be empty or missing. If it's missing create it and paste the following into it:
 ```
 node: wss://bitshares.openledger.info/ws
