@@ -17,6 +17,13 @@ Sync your computer's clock. It should fix the error.
 * Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
 * If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero.
 
+## Upgrading and Installing problems
+
+**Graphenelib problem:**
+> AttributeError: can't set attribute
+
+Fix by specifying graphenelib version: `pip3 install graphenelib==0.6.2`
+
 ## Missing config.yml
 If the last line of the error message in the terminal is this:
 > TypeError: 'NoneType' object is not subscriptable
