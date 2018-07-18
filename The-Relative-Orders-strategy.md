@@ -9,6 +9,7 @@ Each parameter can be acquired by a few different means. In the future additiona
 - [ ] **[Fixed Center Price](https://github.com/Codaone/DEXBot/wiki/Fixed-Center-Price):** You can input any price value for _Quote asset_, which the bot will respect.
 - [ ] **[Dynamic Center Price](https://github.com/Codaone/DEXBot/wiki/Dynamic-Center-Price):** The bot will calculate the center price from the highest bid and lowest ask from the market, and update every time an order is completely filled
 - [ ] **[Center Price Offset based on asset balances](https://github.com/Codaone/DEXBot/wiki/Center-Price-Offset-Based-on-Asset-Balances):** This will move your center price up or down based on your asset balances and defined _Spread_. This helps keep your assets and order sizes balanced, and also helps coping with trending prices.
+- [ ] **Manual Center Price Offset:** You can add an additional offset to move the orders up or down if you think the market is trending. This is independent of the aforementioned automatic offset; you can use either or both. Be careful with this as it could cause the bot to sell everything.
 
 ### Spread
 - [ ] **[Fixed Spread](https://github.com/Codaone/DEXBot/wiki/Fixed-Spread):** This is currently the only option. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
