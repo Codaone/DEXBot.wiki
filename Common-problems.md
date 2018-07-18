@@ -10,6 +10,7 @@
 ## Clock problem
 If you get the following message at the end of an error message:
 > bitsharesapi.exceptions.UnhandledRPCError: Assert Exception: now <= trx.expiration
+
 Sync your computer's clock. It should fix the error.
 
 ## Signature / key problems
