@@ -25,17 +25,13 @@ Sync your computer's clock. It should fix the error.
 
 Fix by specifying graphenelib version: `pip3 install graphenelib==0.6.2`
 
-## Missing config.yml
-If the last line of the error message in the terminal is this:
-> TypeError: 'NoneType' object is not subscriptable
-
-The `~/.config/dexbot/config.yml` might be empty or missing. If it's missing create it and paste the following into it:
-```
-node: wss://bitshares.openledger.info/ws
-workers: {}
-```
+## Order placement takes 5 minutes
+Uninstall and install scrypt with `pip3 uninstall scrypt` and `pip3 --user install scrypt`
 
 ## Node connection problems
+Possible error messages:
+> socket is already closed
+
 Change the node defined in config.yml. See file location below.
 See what node gives you the lowest latency in the DEX, and copy it into the config file.
 
