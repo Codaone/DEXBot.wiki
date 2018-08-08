@@ -3,7 +3,6 @@
 - [ ] Did you use a separate account for each Worker
 - [ ] Did you write the whole asset name with prefix (BRIDGE.LTC, OPEN.ETH, BTS, USD, STEALTH, etc)
 - [ ] Did you make sure the account holds both the assets to be traded
-- [ ] Does the account have some BTS for fee's
 - [ ] Did you toggle the TURN WORKER ON/OFF button to make the Worker actually work
 - [ ] Is your computer clock synchronized
 
