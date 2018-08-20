@@ -15,4 +15,4 @@ $ make install-user
 In case you want dexbot system-wide, use `make install` instead.
 
 # CLI version
-TODO
+to run the CLI version: 
