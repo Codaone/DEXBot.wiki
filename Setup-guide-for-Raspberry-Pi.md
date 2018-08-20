@@ -8,11 +8,30 @@ $ cd dexbot
 $ nano requirements.txt
 ```
 Comment out the pyqt5==5.10 line by adding a hash to the beginning: `#pyqt5==5.10`
-Save and exit with ctrl+x and enter. Then:
+Save and exit with ctrl+x and enter.
+
+Install PyQt5 from the command line:
+
 ```
+$ sudo apt-get update
+$ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+
+```
+ Then I run make check to see if the dependencies are all ok, followed by install-user
+```
+$ make check 
 $ make install-user
 ```
 In case you want dexbot system-wide, use `make install` instead.
 
 # CLI version
+
 to run the CLI version: 
+```
+$ python3 cli.py configure 
+```
+
+# GUI version
+```
+$ python3 gui.py 
+```
