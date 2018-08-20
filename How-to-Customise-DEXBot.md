@@ -7,3 +7,5 @@ These are still mere ideas and lack specific instructions. They will be added gr
 This will disable using your version with unrelated assets, and save users from the headache of understanding prefixes. You might want to allow bitAssets and BTS.
 
 ## Populate the dropdown asset list with your assets.
+
+## Make the default fee-asset the same as BASE
