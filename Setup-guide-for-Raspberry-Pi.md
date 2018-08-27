@@ -1,6 +1,11 @@
 # GUI version
 Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @octomatic on Telegram
 
+This is the version of RaspianStretch June 2018 that works with the following instructions: 
+![Raspian Stretch June 2018 release](https://imgur.com/a/w0IPOt9)
+
+You can download the Raspian Stretch from here: https://www.raspberrypi.org/downloads/raspbian/
+
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
