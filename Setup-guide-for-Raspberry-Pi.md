@@ -2,9 +2,14 @@
 Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @octomatic on Telegram
 
 This is the version of RaspianStretch June 2018 that works with the following instructions: 
-![Raspian Stretch June 2018 release](https://imgur.com/a/w0IPOt9)
 
-You can download the Raspian Stretch from here: https://www.raspberrypi.org/downloads/raspbian/
+RASPBIAN STRETCH WITH DESKTOP
+Image with desktop based on Debian Stretch
+Version:June 2018
+Release date:2018-06-27
+Kernel version:4.14
+
+You can download the Raspian Stretch Desktop from here: https://www.raspberrypi.org/downloads/raspbian/
 
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
