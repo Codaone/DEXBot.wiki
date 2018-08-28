@@ -12,6 +12,8 @@ Kernel version:4.14
 You can download the Raspian Stretch Desktop from here: https://www.raspberrypi.org/downloads/raspbian/
 
 ```
+$ sudo apt-get update
+$ sudo apt-get upgrade
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
