@@ -42,7 +42,7 @@ to run the CLI version:
 ```
 $ python3 cli.py configure 
 ```
-or locate the dexbot-cli in your dot files. 
+or locate the dexbot-cli in your home dir. 
 
 # GUI version
 
