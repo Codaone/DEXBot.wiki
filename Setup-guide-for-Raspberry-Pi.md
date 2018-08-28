@@ -46,7 +46,7 @@ or locate the dexbot-cli in your dot files.
 
 # GUI version
 
-As for dexbot-gui: these binaries may end up in your dotfiles. If you can't find them, try 
+As for dexbot-gui: these binaries may end up in your home dir. If you can't find them, try 
 ```
 $ python3 gui.py 
 ```
