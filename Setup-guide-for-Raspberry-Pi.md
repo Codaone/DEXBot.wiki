@@ -15,7 +15,7 @@ You can download the Raspian Stretch Desktop from here: https://www.raspberrypi.
 $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/Codaone/DEXBot.git dexbot  (or get latest release source code)
 $ cd dexbot   
 $ nano requirements.txt
 ```
