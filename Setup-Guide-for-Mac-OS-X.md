@@ -1,9 +1,9 @@
 Please contribute
 
-# Tested on MacOS Sierra
+# Tested on MacOS Sierra 10.12.6
 (Sierra with python version 3.6.3 with openssl 0.9.8zh 14 Jan 2016)
 
-*** IMPORTANT: Does not work on MacOS High Sierra yet. (fails on default openssl 2.2.7) ***
+*** IMPORTANT: Does not work on MacOS High Sierra 10.13.6 yet. (fails on default openssl 2.2.7) ***
 
 
 ## Installation
