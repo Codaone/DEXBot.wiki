@@ -1,6 +1,6 @@
 Please contribute
 
-# Tested on MacOS Sierra with python version 3.6.6
+# Tested on MacOS Sierra with python version 3.6.3
 
 *** IMPORTANT: Does not work on MacOS High Sierra yet.*** 
 
