@@ -1,6 +1,7 @@
 Please contribute
 
-# Tested on MacOS Sierra. *** IMPORTANT: Does not work on MacOS High Sierra yet.*** 
+# Tested on MacOS Sierra.
+*** IMPORTANT: Does not work on MacOS High Sierra yet.*** 
 python version 3.6.6
 
 ## Installation
