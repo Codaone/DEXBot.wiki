@@ -50,6 +50,10 @@ New available funds may come from trading profits and/or from the transfer from 
 
 At any time the user can adjust range bounds. The strategy will place additional orders to cover the new range when there will be available funds obtained from trade profits or transferred from outside.
 
+### Fallback logic when target spread is not reached
+
+In some rare cases there may be a situation when all funds are allocated, but target spread is not reached. In this case the strategy will cancel furthest buy or sell order and use these funds to place next closer-to-center order to reach the target spread.
+
 ## Modes
 
 ### Mountain
