@@ -17,7 +17,7 @@ On each start the strategy checks whether there are buy and sell orders on the s
 
 The orders are placed on `price * (1 + increment)` distance from each order. Whether defined working range is wide and increment is small, it will result in lots of small orders placed. Order amount is calculated automatically based on defined working range, mode and available balance.
 
-## How profits are made
+### How profits are made
 
 The bot makes orders to buy back more of what it sold for the same total price, and to sell back all of what it bought for a bigger price. This way every time the price moves in an opposite direction, profits are realized. As the price moves back and forth, a little or much, small profits are made and immediately reinvested to increase future profits. This can continue as long as the price ever moves anywhere, and the price stays within assigned range.
 
@@ -34,7 +34,7 @@ While price is not moving anywhere, you may take profits from `spread` (`105-95 
 
 ### Filled orders
 
-Fully filled order on the one sides will result in placing a next closer-to-center order on the opposite side. It will be closer by `price * (1 + increment`).
+Fully filled order on the one side will result in placing a next closer-to-center order on the opposite side. It will be closer by `price * (1 + increment`).
 
 ### Partially filled orders
 
