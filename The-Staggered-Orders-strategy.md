@@ -28,7 +28,7 @@ Increment is a distance between orders and spread is a distance between highest 
 Example setup:
 * spread: 10%
 * increment: 4%
-* orders prices: 83 87 91 95 <center> 105 109 113 117
+* orders prices: 83 87 91 95 \<center\> 105 109 113 117
 
 While price is not moving anywhere, you may take profits from `spread` (`105-95 = 10`), this will give the max profit %. Then imagine that buy order at `95` was filled. The next sell order will be placed at price `101`. Whether it will be filled also, the realized profit will be `101-95 = 6`
 
