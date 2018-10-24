@@ -54,6 +54,7 @@ To create one, make sure you create it in the directory above the source code:
  (env)$ cd DEXBot-0.7.9
 
 ```
+Want to know more about virtualenv? have a look here: https://realpython.com/python-virtual-environments-a-primer/
 
 
 **From Within the DEXbot directory**, Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
