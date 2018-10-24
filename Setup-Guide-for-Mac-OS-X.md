@@ -1,5 +1,7 @@
 Please discuss on telegram if there are any issues.
 
+>> 24 OCT 2018 - Build confirmed for Python 3.7 on OSX 10.13.6 
+
 # Tested on MacOS High Sierra 10.13.6 , scroll down for Sierra version 10.12.6
 
 ## Installation 
