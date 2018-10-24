@@ -45,6 +45,22 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
+
+If you get an error on make install-user and the error message says : 
+
+TEST FAILED: /Users/<<your username>>/Library/Python/3.7/lib/python/site-packages/ does NOT support .pth files
+error: bad install directory or PYTHONPATH then you need to copy and paste into the command line: 
+
+`$export PYTHONPATH=/Users/<<YOUR USERNAME>>/Library/Python/3.7/lib/python/site-packages/`
+   
+then check that the export is valid : Be sure to replace the above path with the one suggested by the installer
+
+`$ echo $PYTHONPATH`
+it should return something like: /Users/<<YOUR USERNAME>>/Library/Python/3.7/lib/python/site-packages/
+
+run `$ make install-user` again
+
+
 If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
 
 # Troubleshooting
