@@ -57,13 +57,13 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 ### Linux
 
 #### DEXBot 
-- **DEXBot config:** `.config/dexbot/config.yml`
-- **DEXBot log:** `.local/share/dexbot/dexbot.log`
-- **DEXBot storage:** `.local/share/dexbot/dexbot.sqlite`
-- **Orders history:** `.local/share/dexbot/history.csv`
+- **DEXBot config:** `~/.config/dexbot/config.yml`
+- **DEXBot log:** `dexbot.log` in working directory (the dir within which you started dexbot)
+- **DEXBot storage:** `~/.local/share/dexbot/dexbot.sqlite`
+- **Orders history:** `~/.local/share/dexbot/history.csv`
 
 #### Uptick
-- **Wallet:** `.local/share/bitshares/bitshares.sqlite`
+- **Wallet:** `~/.local/share/bitshares/bitshares.sqlite`
 
 ### OSX
 
