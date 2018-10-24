@@ -63,7 +63,11 @@ $ pip install --upgrade pip (if needed)
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
+$ dexbot-gui or dexbot-cli
+
 ```
+
+
 
 If you get an error on make install-user and the error message says : 
 
