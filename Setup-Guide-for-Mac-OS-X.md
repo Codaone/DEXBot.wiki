@@ -36,9 +36,28 @@ if its not correct, then you need to fix the path by adding to ~/.bash_profile
 export PATH="/usr/local/opt/openssl/bin:$PATH"
 ```
 
-From Within the DEXbot directory, Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
+if you have a lot of modifications to your OS, we suggest you build inside a virtual env. 
+
+To create one, make sure you create it in the directory above the source code:
 
 ```
+ $ gunzip DEXBot-0.7.9.tar.gz 
+ $ tar -xvpf DEXBot-0.7.9.tar
+ $ ls
+  DEXBot-0.7.9 
+  DEXBot-0.7.9.tar
+
+ $ python3 -m venv env
+ $ source env/bin/activate
+ (env)$ cd DEXBot-0.7.9
+
+```
+
+
+**From Within the DEXbot directory**, Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
+
+```
+$ cd DEXBot-0.7.9
 $ make check 
 $ pip install --upgrade pip (if needed) 
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
@@ -64,6 +83,10 @@ run `$ make install-user` again
 If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
 
 # Troubleshooting
+If you have problem building, there may be an environment issue. Perhaps you may want to consider using a virtual env. here is what you need to do : 
+
+* in the same top level directory as the downloaded source code 
+
 if you get an Error on dexbot-gui startup: SSL: CERTIFICATE_VERIFY_FAILED with Python3:
 
 Go to the folder where Python is installed, e.g., in my case it is installed in the Applications folder with the folder name 'Python 3.6'. Now double click on 'Install Certificates.command'. After that error was gone.
@@ -81,7 +104,7 @@ Go to the folder where Python is installed, e.g., in my case it is installed in 
 ## Installation
 Bring up a terminal
 
-First, make sure you have the python3 version installed from https://python.org. This install will not work with default python  version 2
+First, make sure you have the python3 version installed from https://python.org. **This install will not work with default python version 2**
 
 Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
