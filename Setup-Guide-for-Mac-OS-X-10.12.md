@@ -1,6 +1,6 @@
 Please discuss on telegram if there are any issues. 
 
-## # Please be aware Dexbot is not supported for OSX version below 10.12
+## # Please be aware Dexbot is supported for OSX version 10.12+ and above only
 
 >24 OCT 2018 - Build confirmed for Python 3.7 on OSX 10.13.6 
 
