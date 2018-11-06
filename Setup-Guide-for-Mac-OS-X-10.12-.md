@@ -1,8 +1,10 @@
-Please discuss on telegram if there are any issues.
+Please discuss on telegram if there are any issues. 
+
+## # Please be aware Dexbot is not supported for OSX version below 10.12
 
 >24 OCT 2018 - Build confirmed for Python 3.7 on OSX 10.13.6 
 
-# Tested on MacOS High Sierra 10.13.6 , scroll down for Sierra version 10.12.6
+Tested on MacOS High Sierra 10.13.6 , scroll down for Sierra version 10.12.6
 
 ## Installation 
 Bring up a terminal 
