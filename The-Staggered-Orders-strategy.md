@@ -33,6 +33,8 @@ Example setup:
 
 While price is not moving anywhere, you may take profits from `spread` (`105-95 = 10`), this will give the max profit %. Then imagine that buy order at `95` was filled. The next sell order will be placed at price `101`. If it is also filled, the realized profit will be `101-95 = 6`
 
+Note: on significant price movements non-slope modes can actually bring bigger profit that just usual `spread - increment`. This may happen because newly obtained liquidity from trades is distributed across ALL range, increasing far orders.
+
 ### Filled orders
 
 Fully filled order on the one side will result in placing a next closer-to-center order on the opposite side. It will be closer by `price * (1 + increment`).
@@ -91,9 +93,10 @@ Orders size increase: maximize order size as high as possible. Buy orders as clo
 
 ### Neutral
 
-- All orders `lower_order_quote_amount / sqrt(1 + increment)`
+- Buy orders, from far end towards center: `lower_order_base * sqrt(1 + increment)`
+- Sell orders, from far end towards center: `higher_order_quote * sqrt(1 + increment)`
 
-Neutral mode is for any market, and it is a nice balance between Valley mode and the Mountain mode. It will work well in stable times and also with extreme movements, giving you peace of mind at all times.
+Neutral mode is for any market, and it is a nice balance between Valley mode and the Mountain mode, because order amounts slightly bigger towards the center. It will work well in stable times and also with extreme movements, giving you peace of mind at all times.
 
 Orders size increase: try to flatten everything by increasing order sizes to neutral. When everything is correct, maximize closest orders and then increase other orders to match that.
 
@@ -128,5 +131,9 @@ The smaller the increments the more often orders will be filled, but the smaller
 The smaller the spread the more orders will fill, but the smaller the profit also. There is likely a sweet spot somewhere. You can also use a massive spread like 10,000% if you like, but it is questionable whether you need a bot for that, as an order might fill once per year or so.
 
 If you intend to run the strategy on an always-on computer, then smaller spreads and increments might make sense. If you expect to run the bot once a day, try the default spread (6%) and increment (4%). If you intend to run the bot once a week, sane values might be 20% spread and 10% increment.
+
+**Note:** avoid changing increment and spread without cancelling all orders. This may result in losses. See the "Spread, increment and profits" section.
+
+### Starting balances
 
 It is best to start the strategy with an 'equal' amount of both assets (if you have a symmetric range). 'quote-amount / price' should be 'base-amount'.
