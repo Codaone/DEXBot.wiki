@@ -9,12 +9,13 @@ This strategy works well on laptops and computers that aren't on(line) all the t
 * **Lower bound**: How low do you expect the price to ever go? Buy orders will be placed from center price down to this price. Price of Quote asset as measured in Base asset.
 * **Upper bound**: How high do you expect price to ever reach? Sell orders will be placed from center price up to this price. Price of Quote asset as measured in Base asset.
 * **Allow instant fill**: When several orders fill and the price immediately returns, the bot will have to place orders that will likely fill instantly. If this option is enabled, the target spread will be recovered easily, and some immediate profit will be made. If this is disabled, the bot will have to remove some orders to get the necessary funds to keep going. Default is on, and we recommend keeping it so.
+* **Operational depth**: Actual number of orders to maintain on the books. Instead of placing all orders to cover full range, maintain only N orders deep.
 
 ## Logic
 
 ### Initial orders placement
 
-On each start the strategy checks whether there are buy and sell orders on the specified market. If there is no orders, the strategy will start to place buy and sell orders one-by-one starting from the far end (lower bound and upper bound). This should result in getting the best possible prices even if the center price isn't where expected or moves after starting.
+On each start the strategy checks whether there are buy and sell orders on the specified market. If there are no orders, the strategy will start to place buy and sell orders one-by-one starting from the far end (lower bound and upper bound). This should result in getting the best possible prices even if the center price isn't where expected or moves after starting.
 
 The orders are placed on `price * (1 + increment)` distance from each order. Order amounts are calculated automatically. Bigger range decreases order sizes. Smaller increment decreases order sizes.
 
@@ -33,7 +34,7 @@ Example setup:
 
 While price is not moving anywhere, you may take profits from `spread` (`105-95 = 10`), this will give the max profit %. Then imagine that buy order at `95` was filled. The next sell order will be placed at price `101`. If it is also filled, the realized profit will be `101-95 = 6`
 
-Note: on significant price movements non-slope modes can actually bring bigger profit that just usual `spread - increment`. This may happen because newly obtained liquidity from trades is distributed across ALL range, increasing far orders.
+Note: on significant price movements non-slope modes can actually bring bigger profit than just usual `spread - increment`. This may happen because newly obtained liquidity from trades is distributed across ALL range, increasing far orders.
 
 ### Filled orders
 
@@ -48,6 +49,24 @@ Also, if there are both buy and sell trades resulting in partially filled orders
 ### Allocation of excess funds
 
 New available funds may come from trading profits and/or from the transfer from another account. In both cases these funds will be allocated by expanding the range if needed, or/and by increasing existing orders in size.
+
+### Operational depth
+
+Staggered Orders strategy is intended to work on a wide range like -100x to +100x. To cover such a wide range, it may require hundreds or even thousands of orders. Maintaining such orders count puts a significant overhead on the strategy execution time, on the blockchain (by order placements and cancellation transactions), and also lots of time is needed for initial orders placement. Furthermore, playing with spread and increment also requires replacing of all orders.
+
+As actual trading is happening around market center price, it's enough to keep only N orders around the center to handle price movements in near-center range.
+
+The basic factors to consider while setting operational depth:
+
+* Worker online %. The less worker is online, the more depth it needs to handle price movements.
+* Increment size. The less increment is being used, the more depth it needs. Otherwise, worker may not benefit from catching a large buy or sell candle.
+
+The logic of operational depth is following:
+
+* When initial orders placement is happening, only N-depth orders are placed to orderbook, and remaining orders are kept in memory as "virtual" orders.
+* On each restart the strategy will restore all virtual orders basing on amount of a current furthest real order
+* On price movements, virtual orders are replaced with real orders on as-needed basis to keep no less than N real orders on market
+* When price movement is directed to one side, the opposite side may accumulate excessive orders (`N + x`). These excessive orders will be automatically replaced with virtual orders one-by-one if the actual number of orders on this side will exceed `N + threshold` (`threshold` is defined in code and can be changed later, so current value is omitted here). Note that furthest real order will be replaced only if it's amount is the same as next order closer to the center. This condition is a must to not break normal asset balance distribution inside a trading side.
 
 ### Range expanding
 
