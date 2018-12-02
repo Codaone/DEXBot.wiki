@@ -16,9 +16,9 @@ Each parameter can be acquired by a few different means. For instance, the _cent
 ### Spread
 
 - [ ] **[Fixed Spread](https://github.com/Codaone/DEXBot/wiki/Fixed-Spread):** "Dynamic spread" must be disabled for this option to be available. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
-- [ ] **[Dynamic spread](https://github.com/Codaone/DEXBot/wiki/Dynamic_Spread):** Makes your spread depend on the market's spread - making it change every time new orders are created.
+- [ ] **[Dynamic spread](https://github.com/Codaone/DEXBot/wiki/Dynamic_Spread):** Makes your spread depend on the market's spread - making it change every time new orders are created. To reset orders on market spread changes, you also need to enable "Reset orders on price change" option.
 - [ ] **[Market depth](https://github.com/Codaone/DEXBot/wiki/Dynamic_Spread):** If zero, the market spread will be calculated from the opposite orders on the market, regardless of the order sizes. They might be dust orders, giving us the illusion of a smaller than actual spread. If nonzero(n), the spread will be calculated from n _quote_ depth in the orderbooks. (what would be the average price for/of n _quote_.)
-- [ ] **[Dynamic spread factor](https://github.com/Codaone/DEXBot/wiki/Dynamic_Spread):** How many percent of the market spread should our spread be. < 100% will give us a spread smaller than the market. 
+- [ ] **[Dynamic spread factor](https://github.com/Codaone/DEXBot/wiki/Dynamic_Spread):** How many percent of the market spread should our spread be. < 100% will give us a spread smaller than the market.
 
 ### Order Size
 
