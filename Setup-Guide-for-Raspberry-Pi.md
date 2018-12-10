@@ -1,5 +1,5 @@
 # GUI version
-Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @octomatic on Telegram
+Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @thehapax
 
 This is the version of RaspianStretch June 2018 that works with the following instructions: 
 
