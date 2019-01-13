@@ -31,8 +31,9 @@ Error on install:
           ^~~~~~~~~~~~~~~
 
 This is mainly due to the Ubuntu system was not able to find the scrypt package which can be easily fixed by
-
 `sudo apt-get install libssl-dev`
+
+Also see similar resolutions from [steemit install issues](https://steemit.com/computer/@fr3eze/steem-pythoninstallationonlinux-1ryocg7ebu)
 
 ## Order placement takes 5 minutes
 Uninstall and install scrypt with `pip3 uninstall scrypt` and `pip3 --user install scrypt`
