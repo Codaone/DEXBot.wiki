@@ -51,39 +51,3 @@ Restart bot
 ## Unknown order type
 In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
 
-## File locations
-Sometimes you can solve problems by starting fresh, that is, by removing the files that hold the keys and configuration.
-
-### Windows
-
-#### DEXBot 
-- **DEXBot config:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\config.yml`
-- **DEXBot log:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.log`
-- **DEXBot storage:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.sqlite`
-- **Orders history:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\history.csv`
-
-#### Uptick
-- **Wallet:** `C:\Users\<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
-
-### Linux
-
-#### DEXBot 
-- **DEXBot config:** `~/.config/dexbot/config.yml`
-- **DEXBot log:** `dexbot.log` in working directory (the dir within which you started dexbot)
-- **DEXBot storage:** `~/.local/share/dexbot/dexbot.sqlite`
-- **Orders history:** `~/.local/share/dexbot/history.csv`
-
-#### Uptick
-- **Wallet:** `~/.local/share/bitshares/bitshares.sqlite`
-
-### OSX
-
-#### DEXBot 
-DEXBot log: dexbot.log in the same repository as Makefile
-- **DEXBot config:** `~/Library/Application Support/dexbot/config.yml`
-- **DEXBot log:** `dexbot.log` in the working directory (if you start dexbot from cli)
-- **DEXBot storage:** `~/Library/Application Support/dexbot/dexbot.sqlite`
-- **Orders history:** `~/Library/Application Support/dexbot/orders.csv`
-
-#### Uptick
-- **Wallet:** `~/Library/Application Support/bitshares/bitshares.sqlite`
