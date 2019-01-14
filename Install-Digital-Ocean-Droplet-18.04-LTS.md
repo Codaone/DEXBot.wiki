@@ -7,10 +7,13 @@ Create a new user so you are not using the root account.
 Example: 
 $ sudo adduser <username> sudo 
 
-Then exit as root and login as <username>
+Then exit as root and login as `<username>`
 
+```
 $ python3 --version
 Python 3.6.7
+```
+
 ```
 $ sudo apt-get update
 $ sudo apt-get disc-upgrade
