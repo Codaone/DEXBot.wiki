@@ -2,6 +2,8 @@ Install Dexbot on Digital Ocean Droplet 18.04 LTS
 
 [https://imgur.com/eZpG3wJ](https://imgur.com/eZpG3wJ)
 
+For an older tutorial, please see: https://steemit.com/dexbot/@ihaywood3/installing-dexbot-on-a-virtual-server
+
 Create a new user so you are not using the root account. 
 
 Example: 
