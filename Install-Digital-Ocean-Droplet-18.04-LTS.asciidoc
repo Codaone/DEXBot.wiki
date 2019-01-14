@@ -1,5 +1,8 @@
 Install Dexbot on Digital Ocean Droplet 18.04 LTS
-￼
+
+image::https://imgur.com/eZpG3wJ[Digital Ocean]
+
+
 Create a new user so you are not using the root account. 
 
 Example: 
