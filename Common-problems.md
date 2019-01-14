@@ -35,6 +35,21 @@ This is mainly due to the Ubuntu system was not able to find the scrypt package 
 
 Also see similar resolutions from [steemit install issues](https://steemit.com/computer/@fr3eze/steem-pythoninstallationonlinux-1ryocg7ebu)
 
+Error on make install-user:
+>Best match: PyYAML 4.2b4
+Processing PyYAML-4.2b4.tar.gz
+Writing /tmp/easy_install-fccfyzzf/PyYAML-4.2b4/setup.cfg
+Running PyYAML-4.2b4/setup.py -q bdist_egg --dist-dir /tmp/easy_install-fccfyzzf/PyYAML-4.2b4/egg-dist-tmp-bunv4mwn
+In file included from ext/_yaml.c:565:0:
+ext/_yaml.h:2:10: fatal error: yaml.h: No such file or directory
+ #include <yaml.h>
+          ^~~~~~~~
+compilation terminated.
+Error compiling module, falling back to pure Python
+
+To fix: `pip3 install pyyaml` to
+install pyyaml-3.13
+
 ## Order placement takes 5 minutes
 Uninstall and install scrypt with `pip3 uninstall scrypt` and `pip3 --user install scrypt`
 
