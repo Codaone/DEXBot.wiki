@@ -24,7 +24,7 @@ Sync your computer's clock. It should fix the error.
 
 Fix by specifying graphenelib version: `pip3 install graphenelib==0.6.2`
 
-** Ubuntu Linux - AES problem on make install-user**
+** Ubuntu 18.04, 18.10 Linux - AES problem on make install-user**
 Error on install: 
 >scrypt-1.2.1/libcperciva/crypto/crypto_aes.c:6:10: fatal error: openssl/aes.h: No such file or directory
  #include <openssl/aes.h>
