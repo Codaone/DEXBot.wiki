@@ -1,4 +1,5 @@
-# GUI version
+# Installation
+## GUI version
 Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @thehapax
 
 This is the version of RaspianStretch June 2018 that works with the following instructions: 
@@ -34,19 +35,35 @@ $ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 $ make check 
 $ make install-user
 ```
-In case you want dexbot system-wide, use `make install` instead.
+In case you want dexbot system-wide, use `sudo make install` instead.
 
-# CLI version
+## CLI only
+```
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
+$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ cd dexbot
+$ pip3 install --user -e . # include the dot
+# or for system-wide:
+$ sudo pip3 install -e . # include the dot
+```
+# Running
+## CLI version
 
 to run the CLI version: 
 ```
 $ python3 cli.py configure 
 ```
-or locate the dexbot-cli in your home dir. 
+or locate the dexbot-cli in your home dir. After configuration you can run it with:
+```
+$ dexbot-cli run
+```
 
 # GUI version
 
-As for dexbot-gui: these binaries may end up in your home dir. If you can't find them, try 
+Launch dexbot-gui with the launcher (alt + F2) or from a terminal
+The binaries may end up in your home dir. If you can't find them, try 
 ```
 $ python3 gui.py 
 ```
