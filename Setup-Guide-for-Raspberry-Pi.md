@@ -60,10 +60,13 @@ or locate the dexbot-cli in your home dir. After configuration you can run it wi
 $ dexbot-cli run
 ```
 
-# GUI version
+## GUI version
 
 Launch dexbot-gui with the launcher (alt + F2) or from a terminal
 The binaries may end up in your home dir. If you can't find them, try 
 ```
 $ python3 gui.py 
 ```
+
+# Arch Linux for ARM
+You need *base-devel*, *python3-pip*, and *git* installed. If you want gui, install *pyqt5* using pacman. Then proceed with the instructions above.
