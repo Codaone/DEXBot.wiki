@@ -73,6 +73,7 @@ Our style guidelines is based off of the PEP-8 Standard https://www.python.org/d
 
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * make generally readable code, e.g. avoid using short one letter variables and instead use something more descriptive.
+* git commit style guideline - https://chris.beams.io/posts/git-commit/
 
 If you wish to use an IDE, we recommend PyCharm. There are also many PEP-8 standard code verifiers should you wish to use a different IDE. 
 
