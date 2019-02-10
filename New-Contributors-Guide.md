@@ -24,6 +24,18 @@ This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, 
 
 This project cycle, is from January 1, 2019 - June 30, 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadhseet.
 
+## Request a feature
+1. Check in [issues](https://github.com/Codaone/DEXBot/issues) if someone already has requested the feature 
+2. Create a new issue where you describe the feature
+
+
+## Report a bug
+1. Check in [issues](https://github.com/Codaone/DEXBot/issues) if someone already has reported the bug 
+2. Create a new issue with a descriptive name.
+3. Describe how to reproduce the bug. If possible, use images or GIF's.
+
+## Participate in development
+
 The General process is as follows : sprint -> review & merge -> release
 
 * Build Releases are on an as needed basis and will be announced by the project manager. We currently estimate that builds to be released on a bi-weekly basis. 
@@ -41,6 +53,19 @@ Here are a list of the ongoing [projects and bug sprints](https://github.com/Cod
 
 ### Bug fix sprint 
 An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
+
+## Other supporting activities
+Can you contribute
+- documentation?
+- UX?
+- strategies?
+- data analysis?
+- graphics?
+- infographs?
+- videos?
+- user help?
+
+Reach out to the project group in [Telegram](https://t.me/DEXBOTbts). We are prepared to pay for meaningful contributions.
 
 ## Coding style guideline
 
