@@ -2,6 +2,8 @@ Adapted from Marko Paasila's Learn to Code Strategies repo.
 
 We suggest the following practices to manage own and others' versions of the code. Git is oddly confusing to many, but it's incredibly popular and flexible - and absolutely worth learning. Git has shorthand commands, and I will try to avoid them as they can cause even more confusion if you don't understand the separate stages which they combine.
 
+The following instructions are written for linux
+
 > It won't tell you to open a terminal every time it is needed. Where I put stuff in between tags like this: `< stuff >`, don't copy what I wrote but substitute it (and the tags) with your personal content.
 
 # Prepare
@@ -62,12 +64,23 @@ Whatever files you have worked on, and which you want to save, need to be added 
 You can see the _state_ of version control with `git status`. It will tell you which files have changed or staged. If you edit a file and save it, "git status" will tell you it has changed. You need to save the new state separately with `git commit -m "what has changed"`. Now the changes have been saved locally, and you can return to this point any time in the future and see what happened. Once committed, "git status" will no more show the files as changed, as they are a part of the new _state_
 
 ## Make your changes public
-You might be happy with what you did. You can push the changes to your public repository as a separate branch, or merge them to your master and push the new master to github. Now I'm not on a Linux machine so I can't check the commands. Sorry. I'll continue working on this later.
+You might be happy with what you did. You can push the changes to your public repository as a separate branch, or merge them to your master and push the new master to github.
 
 ## Propose your changes to others
+You can propose your changes in a branch by making a pull request to the upstream respository
 
+From the [Github Guide to creating a pull request:](https://help.github.com/articles/creating-a-pull-request/)
+
+> * On GitHub, navigate to the main page of the repository.
+> * Branch dropdown menuIn the "Branch" menu, choose the branch that contains your commits.
+> * Pull Request buttonTo the right of the Branch menu, click New pull request.
+> * Drop-down menus for choosing the base and compare branchesUse the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
+> * Pull request title and description fieldsType a title and description for your pull request.
+> * Create pull request buttonTo create a pull request that is ready for review, click Create Pull Request. To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. For more information about draft pull requests, see "About pull requests."
 
 # Getting up to date
+
+
 ## Fetch the current state from any interesting repository
 
 
