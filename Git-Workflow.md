@@ -66,24 +66,11 @@ You can see the _state_ of version control with `git status`. It will tell you w
 ## Make your changes public
 You might be happy with what you did. You can push the changes to your public repository as a separate branch, or merge them to your master and push the new master to github.
 
-## Propose your changes to others
-You can propose your changes in a branch by making a pull request to the upstream respository
-
-From the [Github Guide to creating a pull request:](https://help.github.com/articles/creating-a-pull-request/)
-
-> * On GitHub, navigate to the main page of the repository.
-> * Branch dropdown menuIn the "Branch" menu, choose the branch that contains your commits.
-> * Pull Request buttonTo the right of the Branch menu, click New pull request.
-> * Drop-down menus for choosing the base and compare branchesUse the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
-> * Pull request title and description fieldsType a title and description for your pull request.
-> * Create pull request buttonTo create a pull request that is ready for review, click Create Pull Request. To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. For more information about draft pull requests, see "About pull requests."
-
-
-
-# Getting up to date
+# Getting up to date and making a new contribution
 
 Assuming you are a new contributor that has forked codaone master and added remote: 
 ```
+$ git remote -v
 codaone    git@github.com:Codaone/DEXBot.git (fetch)
 codaone    git@github.com:Codaone/DEXBot.git (push)
 origin    https://github.com/NewDeveloper/DEXBot.git (fetch)
@@ -114,6 +101,19 @@ To make a pull request:
 Go to web and click on pull from 500-user-experience-bugs to Codaone/devel branch
 
 In general, Pull = (fetch+merge)
+
+## Propose your changes to others
+You can propose your changes in a branch by making a pull request to the upstream respository
+
+From the [Github Guide to creating a pull request:](https://help.github.com/articles/creating-a-pull-request/)
+
+> * On GitHub, navigate to the main page of the repository.
+> * Branch dropdown menuIn the "Branch" menu, choose the branch that contains your commits.
+> * Pull Request buttonTo the right of the Branch menu, click New pull request.
+> * Drop-down menus for choosing the base and compare branchesUse the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
+> * Pull request title and description fieldsType a title and description for your pull request.
+> * Create pull request buttonTo create a pull request that is ready for review, click Create Pull Request. To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. For more information about draft pull requests, see "About pull requests."
+
 
 ## Trash your work and replace with upstream version
 You can undo changes to a repository's commit history by `git revert` 
