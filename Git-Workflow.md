@@ -78,44 +78,42 @@ From the [Github Guide to creating a pull request:](https://help.github.com/arti
 > * Pull request title and description fieldsType a title and description for your pull request.
 > * Create pull request buttonTo create a pull request that is ready for review, click Create Pull Request. To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. For more information about draft pull requests, see "About pull requests."
 
+
+
 # Getting up to date
 
-
-## Fetch the current state from any interesting repository
-
-`git fetch`
-
-## Merge the changes into your matching branches
-
-Pull = (fetch+merge)
-
-## Merge changes from one branch to another
-Let's say you are working on a branch named after an issue,  and want to merge to your master
-
+Assuming you are a new contributor that has forked codaone master and added remote: 
 ```
-git checkout 123-issue-branch
-git add <files you edited>
-git commit -m "update message here" 
-git push
+codaone    git@github.com:Codaone/DEXBot.git (fetch)
+codaone    git@github.com:Codaone/DEXBot.git (push)
+origin    https://github.com/NewDeveloper/DEXBot.git (fetch)
+origin    https://github.com/NewDeveloper/DEXBot.git (push) 
 ```
 
-The above changes are committed to the 123-issue-branch but now you want to merge them to your master. 
+To get latest development branch from codaone, do:
+```
+$ git checkout -b devel --track codaone/devel
+```
 
-First, lets checkout the master and check that we are on the correct branch:
+Then, make feature edits on your own branch locally, example Issue #500 called user experience bugs:
 ```
-git checkout master
-git branch 
+$ git checkout -b  500-user-experience-bugs
+$ git add ….
+$ git commit -m "……."
+$ git push --set-upstream origin 500-user-experience-bugs
 ```
-then we'll merge from the 123-issue-branch to the master
 
+If changes appear on devel branch before they are able to make a pull request, in order to merge upstream changes :
 ```
-git merge 123-issue-branch --no-ff
+$ git fetch codaone devel
+$ git merge codaone/devel
 ```
-following that we push to the remote server with 
 
-```
-git push
-```
+To make a pull request: 
+
+Go to web and click on pull from 500-user-experience-bugs to Codaone/devel branch
+
+In general, Pull = (fetch+merge)
 
 ## Trash your work and replace with upstream version
 You can undo changes to a repository's commit history by `git revert` 
