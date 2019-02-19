@@ -83,8 +83,48 @@ From the [Github Guide to creating a pull request:](https://help.github.com/arti
 
 ## Fetch the current state from any interesting repository
 
+`git fetch`
 
 ## Merge the changes into your matching branches
 
+Pull = (fetch+merge)
 
-# Trash your work and replace with upstream version
+## Merge changes from one branch to another
+Let's say you are working on a branch named after an issue,  and want to merge to your master
+
+```
+git checkout 123-issue-branch
+git add <files you edited>
+git commit -m "update message here" 
+git push
+```
+
+The above changes are committed to the 123-issue-branch but now you want to merge them to your master. 
+
+First, lets checkout the master and check that we are on the correct branch:
+```
+git checkout master
+git branch 
+```
+then we'll merge from the 123-issue-branch to the master
+
+```
+git merge 123-issue-branch --no-ff
+```
+following that we push to the remote server with 
+
+```
+git push
+```
+
+## Trash your work and replace with upstream version
+You can undo changes to a repository's commit history by `git revert` 
+
+You can also use other undo commands such as `git checkout` and `git reset` to move the HEAD and branch reference pointers to a specific commit. `git revert` does not move the poiners but it will create a new "revert commit"
+
+Example: to revert the changes indicated by the fourth last commit in HEAD, you can do:
+
+```
+git revert HEAD~3
+```
+
