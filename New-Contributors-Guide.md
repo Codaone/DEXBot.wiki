@@ -41,7 +41,7 @@ The General process is as follows : sprint -> review & merge -> release
 * Build Releases are on an as needed basis and will be announced by the project manager. We currently estimate that builds to be released on a bi-weekly basis. 
 * Release Candidates sits 1-2 weeks for evaluation by the public before release
 * Bugs are always worked before enhancements
-* Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123.
+* Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123. see [Git workflow guide](https://github.com/Codaone/DEXBot/wiki/Git-Workflow) for specifics.
 * We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn bitCNY
 * If you are new, please review the issues have been tagged 'Good First Issue'. Before starting development, comment on the issue to submit a price that you would charge for the development to be completed. 
 
