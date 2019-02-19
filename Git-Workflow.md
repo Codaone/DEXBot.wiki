@@ -98,7 +98,7 @@ $ git merge codaone/devel
 
 To make a pull request: 
 
-Go to web and click on pull from 500-user-experience-bugs to Codaone/devel branch
+Go to web and click on pull from origin/500-user-experience-bugs to Codaone/devel branch
 
 In general, Pull = (fetch+merge)
 
