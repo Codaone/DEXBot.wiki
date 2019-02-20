@@ -61,6 +61,8 @@ Want to know more about virtualenv? have a look here: https://realpython.com/pyt
 
 **From Within the DEXbot directory**, Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 
+Be sure to add to your PATH: ~/Library/Python/3.6/bin/ , as this is where dexbot-gui and cli are installed
+
 ```
 $ cd DEXBot-0.7.9
 $ make check 
@@ -69,10 +71,7 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 $ dexbot-gui or dexbot-cli
-
 ```
-
-
 
 If you get an error on make install-user and the error message says : 
 
