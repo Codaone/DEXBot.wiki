@@ -131,3 +131,9 @@ git revert HEAD~3
 * https://nvie.com/posts/a-successful-git-branching-model/
 * https://gist.github.com/Chaser324/ce0505fbed06b947d962
 * https://medium.com/sweetmeat/how-to-perform-a-git-squash-merge-to-turn-a-lengthy-git-commit-history-into-one-merge-commit-and-c62254e9083f
+* https://www.themoderncoder.com/combining-git-commits-with-squash/
+* https://www.atlassian.com/git/tutorials/what-is-version-control
+* https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
+* https://medium.com/sweetmeat/how-to-keep-a-downstream-git-repository-current-with-upstream-repository-changes-10b76fad6d97
+* https://webkul.com/blog/syncing-local-repository-with-remote-repository-on-github/
+
