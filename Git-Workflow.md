@@ -126,3 +126,5 @@ Example: to revert the changes indicated by the fourth last commit in HEAD, you 
 git revert HEAD~3
 ```
 
+## References 
+* https://github.com/codepath/ios_guides/wiki/Using-Git-with-Terminal
