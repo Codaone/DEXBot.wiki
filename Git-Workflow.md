@@ -128,3 +128,6 @@ git revert HEAD~3
 
 ## References 
 * https://github.com/codepath/ios_guides/wiki/Using-Git-with-Terminal
+* https://nvie.com/posts/a-successful-git-branching-model/
+* https://gist.github.com/Chaser324/ce0505fbed06b947d962
+* https://medium.com/sweetmeat/how-to-perform-a-git-squash-merge-to-turn-a-lengthy-git-commit-history-into-one-merge-commit-and-c62254e9083f
