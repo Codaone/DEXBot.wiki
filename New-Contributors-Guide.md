@@ -59,6 +59,8 @@ Here are a list of the ongoing [projects and bug sprints](https://github.com/Cod
 An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
 
 ## Other supporting activities
+Are you new to contributing to open source? here is a good guide: https://opensource.guide/
+
 Can you contribute
 - documentation?
 - UX?
