@@ -19,24 +19,26 @@ Sync your computer's clock. It should fix the error.
 
 ## Upgrading and Installing problems
 
-**Graphenelib problem:**
-> AttributeError: can't set attribute
+### Graphenelib problem
+`AttributeError: can't set attribute`
 
 Fix by specifying graphenelib version: `pip3 install graphenelib==0.6.2`
 
-** Ubuntu 18.04, 18.10 Linux - AES problem on make install-user**
+### Ubuntu 18.04, 18.10 Linux - AES problem on make install-user
+```
 Error on install: 
 >scrypt-1.2.1/libcperciva/crypto/crypto_aes.c:6:10: fatal error: openssl/aes.h: No such file or directory
  #include <openssl/aes.h>
           ^~~~~~~~~~~~~~~
-
+```
 This is mainly due to the Ubuntu system was not able to find the scrypt package which can be easily fixed by
 `sudo apt-get install libssl-dev`
 
 Also see similar resolutions from [steemit install issues](https://steemit.com/computer/@fr3eze/steem-pythoninstallationonlinux-1ryocg7ebu)
 
-Error on make install-user:
->Best match: PyYAML 4.2b4
+### Error on make install-user:
+```
+Best match: PyYAML 4.2b4
 Processing PyYAML-4.2b4.tar.gz
 Writing /tmp/easy_install-fccfyzzf/PyYAML-4.2b4/setup.cfg
 Running PyYAML-4.2b4/setup.py -q bdist_egg --dist-dir /tmp/easy_install-fccfyzzf/PyYAML-4.2b4/egg-dist-tmp-bunv4mwn
@@ -46,9 +48,17 @@ ext/_yaml.h:2:10: fatal error: yaml.h: No such file or directory
           ^~~~~~~~
 compilation terminated.
 Error compiling module, falling back to pure Python
-
+```
 To fix: `pip3 install pyyaml` to
 install pyyaml-3.13
+
+### [Errno 2] No such file or directory: 'pyuic5': 'pyuic5'
+
+This means that 'pyuic5' is not in your PATH for some reason. Solution: find where 'pyuic5' is and add it into PATH:
+
+```
+export PATH=~/.local/bin:$PATH
+```
 
 ## Order placement takes 5 minutes
 Uninstall and install scrypt with `pip3 uninstall scrypt` and `pip3 --user install scrypt`
