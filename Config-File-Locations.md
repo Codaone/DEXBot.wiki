@@ -16,7 +16,7 @@ Sometimes you can solve problems by starting fresh, that is, by removing the fil
 
 #### DEXBot 
 - **DEXBot config:** `~/.config/dexbot/config.yml`
-- **DEXBot log:** `dexbot.log` in working directory (the dir within which you started dexbot)
+- **DEXBot log:** `dexbot.log` in working directory (the dir within which you started dexbot) for cli version, and `~/.local/share/dexbot/dexbot.log` for the GUI version
 - **DEXBot storage:** `~/.local/share/dexbot/dexbot.sqlite`
 - **Orders history:** `~/.local/share/dexbot/history.csv`
 
