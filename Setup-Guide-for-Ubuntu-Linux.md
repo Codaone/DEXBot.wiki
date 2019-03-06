@@ -4,7 +4,7 @@ Tested on Ubuntu 16.04 LTS, but should work on other Debian based distribution o
 
 Supported Ubuntu versions: 16.04 LTS and newer (for now only tested on Ubuntu 16.04 LTS)
 
-**Note: when you run dexbot on a linux vps with a non root user is to run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**
+**NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**
 
 ## Installation
 Bring up a terminal with CTRL + Alt + T.
