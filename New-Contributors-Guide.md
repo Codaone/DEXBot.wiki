@@ -75,7 +75,7 @@ Reach out to the project group in [Telegram](https://t.me/DEXBOTbts). We are pre
 
 ## Coding style guideline
 
-Our style guidelines is based off of the PEP-8 Standard https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
+Our style guidelines are based off of the PEP-8 Standard https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * make generally readable code, e.g. avoid using short one letter variables and instead use something more descriptive.
