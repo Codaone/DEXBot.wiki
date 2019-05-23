@@ -14,7 +14,7 @@ Key project members are:
 * Lead Developer: @octomatic
 * Supporting Developer: @vvk123
 * Build Maintainer: @joelva
-* Quality Assurance : [ Role is open ]
+* Quality Assurance : @bitProfessor
 
 ## Contributor Covenant Code of Conduct
 Please see https://github.com/bitshares/bitshares-ui/blob/develop/CODE_OF_CONDUCT.md
