@@ -5,6 +5,7 @@
 - [ ] Did you make sure the account holds both the assets to be traded
 - [ ] Did you toggle the TURN WORKER ON/OFF button to make the Worker actually work
 - [ ] Is your computer clock synchronized
+- [ ] Are you running at least python 3.6?
 
 ## Clock problem
 If you get the following message at the end of an error message:
@@ -76,3 +77,5 @@ Restart bot
 ## Unknown order type
 In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
 
+## python version
+Dexbot is currently running on a minimum version of python3.6. If you have trouble upgrading your system to this version, please see this guide for help https://realpython.com/installing-python/
