@@ -90,6 +90,29 @@ Coding guidelines in general:
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
 * Use setuptools, setup.py and requirements.txt accordingly for new package additions
 
+## Visualizations Style Guideline
+In general,
+- developers should use Pandas for handling data, not arrays
+- Use the dash libraries for plotting 
+- Ensure that the plotly data is privacy protected
+- avoid use of global variables
+- use logging instead of print statements - observe style for commenting and structure from existing code base
+
+References below:
+
+Guide to logging
+https://realpython.com/python-logging/
+ 
+Guide to Pandas:
+http://pandas.pydata.org/pandas-docs/stable/
+
+Dash User guide:
+https://dash.plot.ly/
+
+Dash Plotting Examples: 
+https://github.com/plotly/simple-example-chart-apps
+
+
 ## Build environments
 
 We strongly encourage the use of virtualenv for your local development environment. For more about how to use virtualenv with python 3.6 please see
