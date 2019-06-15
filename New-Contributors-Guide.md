@@ -96,6 +96,7 @@ In general,
 - Use the dash libraries for plotting 
 - Ensure that the plotly data is privacy protected. Here is an example of how to turn on [Plotly Data Privacy](https://gist.github.com/thehapax/5d9b77bd157ee2cb04ffd09f470ed49c)
 - avoid use of global variables
+- Keep your display controls simple. If your visualisations have a need for complex tabs or menus, please speak with one of team members first. Remember that your visualization will be integrated into the rest of the system and must be kept modular.
 - use logging instead of print statements - observe style for commenting and structure from existing code base
 
 References below:
