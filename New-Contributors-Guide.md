@@ -94,7 +94,7 @@ Coding guidelines in general:
 In general,
 - developers should use Pandas for handling data, not arrays
 - Use the dash libraries for plotting 
-- Ensure that the plotly data is privacy protected
+- Ensure that the plotly data is privacy protected. Here is an example of how to turn on [Plotly Data Privacy](https://gist.github.com/thehapax/5d9b77bd157ee2cb04ffd09f470ed49c)
 - avoid use of global variables
 - use logging instead of print statements - observe style for commenting and structure from existing code base
 
