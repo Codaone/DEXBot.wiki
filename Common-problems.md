@@ -82,4 +82,8 @@ In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force 
 Dexbot is currently running on a minimum version of python3.6. If you have trouble upgrading your system to this version, please see this guide for help https://realpython.com/installing-python/
 
 ## virtual environments
-When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. This also enables experimentation with different versions. See this guide for how to use a virtualenv: https://realpython.com/courses/working-python-virtual-environments/
+When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. This also enables experimentation with different versions. See this guide for how to use a virtualenv: 
+<ul>
+<li>https://realpython.com/courses/working-python-virtual-environments/
+<li>https://realpython.com/python-virtual-environments-a-primer/
+</ul>
