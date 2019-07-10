@@ -83,7 +83,5 @@ Dexbot is currently running on a minimum version of python3.6. If you have troub
 
 ## virtual environments
 When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. This also enables experimentation with different versions. See this guide for how to use a virtualenv: 
-<ul>
-<li>https://realpython.com/courses/working-python-virtual-environments/
-<li>https://realpython.com/python-virtual-environments-a-primer/
-</ul>
+- [Working with Python Virtual Environments ](https://realpython.com/courses/working-python-virtual-environments/)
+- [Python Virtual Environments, A Primer](https://realpython.com/python-virtual-environments-a-primer/)
