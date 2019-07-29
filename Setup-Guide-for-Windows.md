@@ -1,5 +1,9 @@
 # Windows
 
+DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/Codaone/DEXBot/releases/tag/0.13.3
+
+For the most up-to-date version of the Installer, please view https://github.com/Codaone/DEXBot and scroll down the page to see the "Download the latest release for Windows, OSX and Linux from:...." link.
+
 You can either download a [package](https://github.com/Codaone/DEXBot/releases) or install from the command-line. If you want updates more often and quickly, take the command-line route. If you just want it as easily as possible download the package, which is recommended for the Windows users.
 
 Supported Windows versions: 7, 8.1 and 10
