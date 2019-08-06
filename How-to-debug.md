@@ -6,7 +6,7 @@
 
 # **12.2** How to debug dexbot
 
-**12.2.1** When you have an errors during dexbot execution it's often desirable to provide a debug log in the bugreport. To provide a base-level debug you need to run dexbot in cli mode using the following command:
+**12.2.1** When you have an errors during DEXBot execution it's often desirable to provide a debug log in the bugreport. To provide a base-level debug you need to run dexbot in cli mode using the following command:
 
 **12.2.1.1** `dexbot-cli -v4 run`
 
