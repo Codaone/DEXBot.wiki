@@ -1,3 +1,5 @@
+## 7.0 Fixed Order Size
+
 **7.0.1** With this option you can decide what size orders should be in the Quote asset. In the BTS:USD market, the unit of measure is USD, BTS price is measured in USD, USD is the _Base asset_, and BTS is the _Quote asset_. So when you input an order size, it means how many BTS you will buy and sell in each order.
 
 **7.0.2** Since you buy and sell equal amounts of BTS, assuming price doesn't move anywhere, you won't accumulate any BTS, ony USD. That is if you succeed in making profit of course.
