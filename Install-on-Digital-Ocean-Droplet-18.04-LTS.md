@@ -40,7 +40,7 @@ $ wget https://github.com/Codaone/DEXBot/archive/0.9.5.tar.gz
 $ tar xvfz 0.9.5.tar.gz
 ```
 
-**13.4** install dexbot
+**13.4** Install DEXBot
 ```
 $ cd DEXBot-0.9.5
 $ make check
