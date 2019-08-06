@@ -1,3 +1,5 @@
+## 8.0 Fixed Spread
+
 **8.1** The user defines the spread percentage to be used by the strategy. This is very simple and unproblematic. There are a few things to remember when deciding a spread:
 
 **8.1.1** Since the price fluctuates, the _effective spread_ will be slightly smaller than the _nominal spread_.
