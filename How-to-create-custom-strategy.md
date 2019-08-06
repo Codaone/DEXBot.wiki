@@ -1,3 +1,5 @@
+## 10.0 How to Create a Custom Strategy
+
 ## **10.1** How to start on custom strategy
 
 **10.1.1** Take `dexbot/strategies/strategy_template.py` and `dexbot/strategies/config_parts/strategy_config.py` as templates for a new strategy. `strategy_template.py` contains strategy skeleton, while `strategy_config.py` contains strategy config options.
