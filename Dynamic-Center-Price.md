@@ -1,3 +1,5 @@
+**5.0** Dynamic Center Price
+
 **5.0.1** Calculates the supposed center price from the actual market in question.
 
 **5.1** Currently the only option is calculating from closest opposite orders. In active markets this likely represents the center price pretty well, but there are occasions where it doesn't:
