@@ -1,6 +1,6 @@
 ## 11.0 How to Customise DEXBot
 
-**11.1** Third Parties can modify DEXBot to specific requirements to appeal to a specific customer base by a few relatively simple changes to make it more user friendly. BitShares Gateways may wish design their own DEXBot GUI to focus on the Gateway's own assets.
+**11.1** Third Parties can modify DEXBot themselves to meet specific requirements to appeal to a specific customer base by a few relatively simple changes to make it more user friendly. BitShares Gateways may wish design their own DEXBot GUI to focus on the Gateway's own assets.
 
 ## 11.2 Change the colours and the title
 **11.2.1** Redesign the GUI to emphasis your Gateway or BitShares business
