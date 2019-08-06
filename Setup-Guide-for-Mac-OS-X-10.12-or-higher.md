@@ -113,7 +113,7 @@ error: bad install directory or PYTHONPATH then you need to copy and paste into 
 
 **16.10.2** First, make sure you have the python3 version installed from https://python.org. **This install will not work with default python version 2**
 
-**16.10.3**Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
+**16.10.3** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
 $ make check 
 $ pip install --upgrade pip (if needed) 
