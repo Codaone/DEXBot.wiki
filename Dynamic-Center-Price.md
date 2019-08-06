@@ -1,4 +1,4 @@
-**5.0** Dynamic Center Price
+## **5.0** Dynamic Center Price
 
 **5.0.1** Calculates the supposed center price from the actual market in question.
 
