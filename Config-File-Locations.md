@@ -1,4 +1,5 @@
-## File locations
+## **4.0** Config File locations
+
 **4.1** Sometimes you can solve problems by starting fresh, that is, by removing the files that hold the keys and configuration; here is how:
 
 ### **4.2** Windows
