@@ -43,9 +43,7 @@
 
 **21.9** For maximal profit opposite orders need to be similar in size. Your profit is determined by the smaller of the orders. 
 
-**21.9.1** You need to look for values that give you the best combination of a spread as large as possible, and as many filled orders as possible. 
-
-**21.9.1.1** The market activity in question limits both. 
+**21.9.1** You need to look for values that give you the best combination of a spread as large as possible, and as many filled orders as possible. The market activity in question limits both. 
 
 **21.9.2** In active markets you get lots of filled orders, and the spreads are small. In inactive markets the spreads are large, but filled orders only few.
 
