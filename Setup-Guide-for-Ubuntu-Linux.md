@@ -1,63 +1,63 @@
-# Linux
+# 18.0 Setup Guide for Ubuntu Linux
 
-Tested on Ubuntu 16.04 LTS, but should work on other Debian based distribution of similar age. Ubuntu 14.04 is not supported.
+**18.1** Tested on Ubuntu 16.04 LTS, but should work on other Debian based distribution of similar age. Ubuntu 14.04 is not supported.
 
-Supported Ubuntu versions: 16.04 LTS and newer (for now only tested on Ubuntu 16.04 LTS)
+**18.1.1** Supported Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS)
 
-**NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**
+** **18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**
 
-## Installation
-Bring up a terminal with CTRL + Alt + T.
+## **18.2** Installation
+**18.2.1** Bring up a terminal with CTRL + Alt + T.
 
-Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
+**18.2.2** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
-If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
+**18.3** If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
 
-### Missing packages
-On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository:
+### 18.4 Missing packages
+**18.4.1** On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository:
 ```
 $ sudo apt-get install -y software-properties-common
 $ sudo add-apt-repository universe
 ```
-NOTE: You don’t need to upgrade the system; the issue here is about the _range_ of packages available, not how new/old the packages are.
+**18.4.2** NOTE: You don’t need to upgrade the system; the issue here is about the _range_ of packages available, not how new/old the packages are.
 
-## Running
-Type the following command (without the $-sign) and press enter.
+## 18.5 Running
+**18.5.1** Type the following command (without the $-sign) and press enter.
 ```
 $ dexbot-gui
 ```
-The bot writes a log file in the same working directory. If you are running the GUI you can watch the output with: `tail -f ~/.local/share/dexbot/dexbot.log` (write in a separate command-line and press Enter)
+**18.5.2** The bot writes a log file in the same working directory. If you are running the GUI you can watch the output with: `tail -f ~/.local/share/dexbot/dexbot.log` (write in a separate command-line and press Enter)
 
-A local API node can be configured in `~/.config/dexbot/config.yml`.
+**18.5.3** A local API node can be configured in `~/.config/dexbot/config.yml`.
 
-You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
+**18.5.4** You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
 
-Use your "private key" not your web password for Crypto-Bridge for the worker privkey. You can find it in the public/private key viewer.
+**18.5.5** Use your "private key" not your web password for Crypto-Bridge for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client.
 
-## Updating
-Assuming you are on master branch:
+## 18.6 Updating
+**18.6.1** Assuming you are on master branch:
 ```
 $ cd ~/dexbot
 $ git pull
 $ make install-user
 ```
-# Using package
+# 18.7 Using package
 
-## Installation
-1. Download the latest release tar.gz file 
-2. Extract the file into your folder of choice
+## 18.7.1 Installation
+**18.7.1.1** Download the latest release tar.gz file 
+**18.7.1.2** Extract the file into your folder of choice
 
-## Running
-1. Double click either dexbot-cli or dexbot-gui executable
+## 18.7.2 Running
+**18.7.2.1** Double click either dexbot-cli or dexbot-gui executable
 
-## Updating
-1. Remove the old version (no need to delete config and database files)
-2. Repeat installation process
+## 18.8 Updating
+**18.8.1** Remove the old version (no need to delete config and database files)
+**18.8.2** Repeat installation process
 
-## Troubleshooting
-Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
+## 18.9 Troubleshooting
+**18.9.1** Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
