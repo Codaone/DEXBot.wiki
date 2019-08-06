@@ -1,8 +1,8 @@
 ## 12.0 How to Debug DEXBot
 
-# 12.1 Dexbot logging
+# 12.1 DEXBot logging
 
-**12.1.1** By default, dexbot uses `info` level logging. You can look at `dexbot.log` file, see [File locations](Common-problems#file-locations).
+**12.1.1** By default, DEXBot uses `info` level logging. You can look at `dexbot.log` file, see [File locations](Common-problems#file-locations).
 
 # **12.2** How to debug dexbot
 
