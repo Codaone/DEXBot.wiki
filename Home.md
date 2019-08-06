@@ -1,4 +1,4 @@
-**1.01** Welcome to the DEXBot wiki!
+# **1.01** Welcome to the DEXBot wiki!
 
 **1.1** DEXBot is a _Market Making Bot_ funded by a BitShares Worker. The purpose of the bot is to allow anyone to easily provide liquidity in any market in the BitShares Decentralized Exchange, the DEX. The software will be as easy to use as possible. There will be conservative and sane defaults for anyone to get easily started. Rather than simply holding, users can put their assets to work - adding value to the DEX - and hopefully doing so profitably. Of course no profit can be promised.
 
