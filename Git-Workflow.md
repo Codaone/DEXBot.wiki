@@ -1,3 +1,5 @@
+## 9.0 Git Workflow
+
 **9.1** Adapted from Marko Paasila's Learn to Code Strategies repo. 
 
 **9.1.1** We suggest the following practices to manage own and others' versions of the code. Git is oddly confusing to many, but it's incredibly popular and flexible - and absolutely worth learning. Git has shorthand commands, and I will try to avoid them as they can cause even more confusion if you don't understand the separate stages which they combine.
