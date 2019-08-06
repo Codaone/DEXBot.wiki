@@ -1,4 +1,4 @@
-### 17.0 Setup Guide for Raspberry Pi
+# 17.0 Setup Guide for Raspberry Pi
 # 17.1 Installation
 ## 17.2 GUI version
 *17.2.1** Tested on Pi 3 B+ with Raspbian Stretch 7.0 by @thehapax
