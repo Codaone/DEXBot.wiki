@@ -17,7 +17,7 @@
 
 **9.4** Now that you have a public repository, you must pair it with a local copy on your computer:
 
-## **9.4.1 **Install and configure git
+## **9.4.1** Install and configure git
 ```
 sudo apt install git gitg meld
 ```
