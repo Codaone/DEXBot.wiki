@@ -9,7 +9,9 @@
 **13.2** Create a new user so you are not using the root account. 
 
 **13.2.1** Example: 
+``` 
 $ sudo adduser <username> sudo 
+```
 
 **13.2.2** Then exit as root and login as `<username>`
 
