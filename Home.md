@@ -9,7 +9,7 @@
 **1.4** The bot does not have to be running continuously. The placed orders will remain on the books, and once online again the bot will update orders according to strategy. This is intentional, so that any user can make use of the bot on their own laptop. Some DEXBot modes/strategies are better suited to running the bot intermittently.
 
 # **1.5** Usage
-At this point the bot contains two strategies:
+**1.5.0.1** At this point the bot contains two strategies:
 
 **1.5.1** * **[Relative Orders](https://github.com/Codaone/DEXBot/wiki/The-Relative-Orders-strategy)**, which places a buy order below, and sell order above the supposed centre price. It is suitable for established and active markets with enough participants. EXtreme caution is advised in inactive and low-participance markets; the Relative Orders feature is very likely to make losses in these conditions.
 
