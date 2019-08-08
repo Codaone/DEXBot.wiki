@@ -9,17 +9,17 @@
 - **4.2.3 DEXBot storage:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\dexbot.sqlite`
 - **4.2.4 Orders history:** `C:\Users\<user>\AppData\Local\Codaone Oy\dexbot\history.csv`
 
-#### **4.2.5** Uptick
+#### 4.2.5 Uptick
 - **4.2.5.1 Wallet:** `C:\Users\<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`
 
-### **4.3** Linux: DEXBot file locations
+### 4.3 Linux: DEXBot file locations
 
 - **4.3.1 DEXBot config:** `~/.config/dexbot/config.yml`
 - **4.3.2 DEXBot log:** `dexbot.log` in working directory (the dir within which you started dexbot) for cli version, and `~/.local/share/dexbot/dexbot.log` for the GUI version
 - **4.3.3 DEXBot storage:** `~/.local/share/dexbot/dexbot.sqlite`
 - **4.3.4 Orders history:** `~/.local/share/dexbot/history.csv`
 
-#### **4.3.5 **Uptick
+#### 4.3.5 Uptick
 - **4.3.5.1 Wallet:** `~/.local/share/bitshares/bitshares.sqlite`
 
 ### **4.4** OSX: DEXBot file locations
