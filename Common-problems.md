@@ -15,12 +15,13 @@
 **3.2.1** If you get the following message at the end of an error message:
 > bitsharesapi.exceptions.UnhandledRPCError: Assert Exception: now <= trx.expiration
 
-**3.2.2** Sync your computer's clock. It should fix the error.
+**3.2.2** Sync your computer's clock. It should fix the error. [Guide for reference](https://www.guidingtech.com/3119/windows-clock-sync/)
 
 ## **3.3** Signature / key problems
 > base58CheckDecode
 * **3.3.1** Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
-* **3.3.2** If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero.
+* **3.3.2** If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero. 
+For details see [here](https://github.com/Codaone/DEXBot/wiki/Config-File-Locations)
 
 ## **3.4** Upgrading and Installing problems
 
@@ -73,7 +74,7 @@ Possible error messages:
 > socket is already closed
 
 **3.9.1** Change the node defined in config.yml. See file location below.
-See what node gives you the lowest latency in the DEX, and copy it into the config file.
+See what node gives you the lowest latency in the DEX, and copy it into the config file. Automatically changing nodes feature is available for the CLI version, soon to be on the GUI too.
 
 ## **3.10** DEXBot GUI freezes and no orders are created
 **3.10.1** Restart bot
@@ -85,6 +86,8 @@ See what node gives you the lowest latency in the DEX, and copy it into the conf
 DEXBot is currently running on a minimum version of python3.6. If you have trouble upgrading your system to this version, please see this guide for help https://realpython.com/installing-python/
 
 ## **3.13** Virtual Environments
-**3.13.1** When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. This also enables experimentation with different versions. See this guide for how to use a virtualenv: 
+**3.13.1** When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. Windows Users should try the Install Wizard but alternatively can install DEXBot on a Virtual Machine; using software like [VirtualBox](https://www.virtualbox.org) Also available for use with MacOS. 
+This also enables experimentation with different versions. See this guide for how to use a virtualenv: 
 - [Working with Python Virtual Environments ](https://realpython.com/courses/working-python-virtual-environments/)
 - [Python Virtual Environments, A Primer](https://realpython.com/python-virtual-environments-a-primer/)
+- [Installing Ubuntu to run DEXBot. Can be used on MacOS or Windows using VirtualBox](https://medium.com/@CryptoKong123/en-how-to-install-linux-ubuntu-16-04-and-then-dexbot-b6c7f5b38c63)
