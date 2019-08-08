@@ -1,9 +1,9 @@
 ### 14.0 New Contributors Guide
 ## 14.1 Introduction
 
-**14.1.1** Hello new contributors, and welcome to dexbot. We are a group that works on open source market making with the Bitshares DEX. Before you get started, please observe the following: 
+**14.1.1** Hello new contributors, and welcome to DEXBot. We are a group that works on open source market making with the Bitshares DEX. Before you get started, please observe the following: 
 
-**14.1.2** For general information about DEXBot please visit the [Website](https://dexbot.info)
+**14.1.2** For general information about DEXBot please join us on Telegram t.me/DEXBotbts and visit the [Website](https://dexbot.info)
 
 **14.1.3** If you would like to get involved you can join us in the Telegram [Dexbot Chat Room](https://t.me/DEXBOTbts) and for new contributors, where you can ask questions and get help. 
 
