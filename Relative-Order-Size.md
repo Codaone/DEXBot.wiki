@@ -1,5 +1,7 @@
 ## 15.0 Relative Order Size
 
+
+
 **15.1** Instead of manually defining an order size, this method makes the order sizes a percentage of the balance of the asset to be allocated. For a buy order it takes a percentage of the available _Base asset_, and for a sell order it takes a percentage of the available _Quote asset_.
 
 **15.2** This method has two main advantages, and a small disadvantage:
