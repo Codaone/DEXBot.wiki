@@ -20,11 +20,11 @@
 
 * **22.1.5** **Upper bound**: How high do you expect price to ever reach? Sell orders will be placed from center price up to this price. Price of Quote asset as measured in Base asset.
 
-* **22.1.5** **Allow instant fill**: When several orders fill and the price immediately returns, the bot will have to place orders that will likely fill instantly. 
+* **22.1.5.1** **Allow instant fill**: When several orders fill and the price immediately returns, the bot will have to place orders that will likely fill instantly. 
 
-**22.1.5.1** If this option is enabled, the target spread will be recovered easily, and some immediate profit will be made. 
+**22.1.5.1.1** If this option is enabled, the target spread will be recovered easily, and some immediate profit will be made. 
 
-**22.1.5.2** If this is disabled, the bot will have to remove some orders to get the necessary funds to keep going. Default is on, and we recommend keeping it so.
+**22.1.5.1.2** If this is disabled, the bot will have to remove some orders to get the necessary funds to keep going. Default is on, and we recommend keeping it so.
 
 * **22.1.6** **Operational depth**: Actual number of orders to maintain on the books. Instead of placing all orders to cover full range, maintain only N orders deep.
 
@@ -48,11 +48,11 @@
 
 ### 22.4 Spread, increment and profits
 
-**22.4.1** Increment is a distance between orders and spread is a distance between highest buy and lowest sell orders of the strategy. 
+**22.4.1** Increment is a distance between orders and spread is the distance between the highest buy orders and the lowest sell orders of the strategy.
 
 **22.4.2** The actual profit will not be equal to defined `spread` as you may think. The profit will be somewhere between `spread` and `spread - increment`. Why? Because the resulting profits is a combination of *spread trades* and *volatility trades*. 
 
-**22.4.3** Lets take a look at the simple example to understand this.
+**22.4.3** Lets take a look at a simple example to understand this:
 
 **22.4.3.1** Example setup:
 * **22.4.3.2** spread: 10%
@@ -94,7 +94,7 @@
 
 * **22.9.3.1** When initial orders placement is happening, only N-depth orders are placed to orderbook, and remaining orders are kept in memory as "virtual" orders.
 
-* **22.9.3.2** On each restart the strategy will restore all virtual orders basing on amount of a current furthest real order
+* **22.9.3.2** On each restart the strategy will restore all virtual orders based on the amount of the current furthest real order
 
 * **22.9.3.3** On price movements, virtual orders are replaced with real orders on as-needed basis to keep no less than N real orders on market
 
@@ -114,7 +114,7 @@
 
 ## 22.12 Modes
 
-### 22.12.1 Mountain
+### 22.12.1 Mountain Mode
 
 - **22.12.1.1** Buy orders same QUOTE
 - **22.12.1.2** Sell orders same BASE
@@ -123,7 +123,7 @@
 
 **22.12.1.4** Orders size increase: maximize order size as close to center as possible. When all orders are max, the new increase round is started from the furthest order.
 
-### 22.12.2 Valley
+### 22.12.2 Valley Mode
 
 - **22.12.2.1** Buy orders same BASE
 - **22.12.2.2** Sell orders same QUOTE
@@ -138,13 +138,13 @@
 
 **22.12.3.2** Buy and sell slope is good for accumulating the other asset. You could for instance invest $50k with this strategy and reap profits with $100 sized orders over a massive range. It's like milking the market or "financial independence mode"
 
-**22.12.3.3** Orders size increase: maximize order size as low as possible. Buy orders maximized as far as possible (same as valley), and sell orders as close as possible to the center price (same as mountain).
+**22.12.3.3** Orders size increase: maximize order size as low as possible. Buy orders maximized as far as possible (same as valley), and sell orders as close as possible to the center price (same as mountain mode).
 
-### 22.12.4 Sell slope
+### 22.12.4 Sell Slope Mode
 
 - **22.12.4.1** All orders same QUOTE (profit made in BASE)
 
-**22.12.4.2** Orders size increase: maximize order size as high as possible. Buy orders as close to the center price (same as mountain), and sell orders as far as possible from the center price (same as valley).
+**22.12.4.2** Orders size increase: maximize order size as high as possible. Buy orders as close to the center price (same as mountain mode), and sell orders as far as possible from the center price (same as valley mode).
 
 ### 22.12.5 Neutral
 
@@ -179,7 +179,7 @@
 
 **22.14.1.1** The most important thing is to make the range (upper and lower bounds) wide enough. 
 
-**22.14.1.1.1** If you don't do this, you will end up with only the worse of the assets. Do you want that to happen? If not, use a massive range. We suggest +-100x. Yes, 10,000x range. 
+**22.14.1.1.1** If you don't do this, you will end up with only the worst of the assets. Do you want that to happen? If not, use a massive range. We suggest +-100x. Yes, 10,000x range. 
 
 **22.14.1.1.2** With mountain and neutral mode it will cost very little to increase your range from 10x to 100x, so do it. With valley mode it costs much, but if you are using it to begin with you expect huge volatility, so do it. With buy slope it's cheap to extend upper bound, and with sell slope the opposite.
 
