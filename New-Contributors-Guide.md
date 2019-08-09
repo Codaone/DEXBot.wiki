@@ -61,7 +61,7 @@ If an issue missed the intended milestone completion, be sure to make a comment 
 ## 14.14 Other supporting activities
 **14.14.1** Are you new to contributing to open source? here is a good guide: https://opensource.guide/
 
-**14.15** Can you contribute
+**14.15** Can you contribute:
 - **14.15.1** documentation?
 - **14.15.2** UX?
 - **14.15.3** strategies?
@@ -96,7 +96,7 @@ If an issue missed the intended milestone completion, be sure to make a comment 
 - *14.20.1.2** Use the dash libraries for plotting 
 - **14.20.1.3** Ensure that the plotly data is privacy protected. Here is an example of how to turn on [Plotly Data Privacy](https://gist.github.com/thehapax/5d9b77bd157ee2cb04ffd09f470ed49c)
 - *14.20.1.4** avoid use of global variables
-- **14.20.1.5** Keep your display controls simple. If your visualisations have a need for complex tabs or menus, please speak with one of team members first. Remember that your visualization will be integrated into the rest of the system and must be kept modular.
+- **14.20.1.5** Keep your display controls simple. If your visualisations have a need for complex tabs or menus, please speak with one of the team members first. Remember that your visualization will be integrated into the rest of the system and must be kept modular.
 - **14.20.1.6** use logging instead of print statements - observe style for commenting and structure from existing code base
 
 **14.21** References below:
@@ -110,17 +110,17 @@ http://pandas.pydata.org/pandas-docs/stable/
 **14.21.3** Dash User guide:
 https://dash.plot.ly/
 
-**14.22.4** Dash Plotting Examples: 
+**14.21.4** Dash Plotting Examples: 
 https://github.com/plotly/simple-example-chart-apps
 
 
-## 14.23 Build environments
+## 14.22 Build environments
 
-**14.23.1** We strongly encourage the use of virtualenv for your local development environment. For more about how to use virtualenv with python 3.6 please see
+**14.22.1** We strongly encourage the use of virtualenv for your local development environment. For more about how to use virtualenv with python 3.6 please see
 
-* **14.23.1.1** https://docs.python.org/3.6/tutorial/venv.html
+* **14.22.1.1** https://docs.python.org/3.6/tutorial/venv.html
 
 
-## 14.24 Git Workflow
+## 14.23 Git Workflow
 
 **14.24.1** see https://github.com/Codaone/DEXBot/wiki/Git-Workflow
