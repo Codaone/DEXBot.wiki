@@ -24,7 +24,7 @@
 
 ### **4.4** OSX: DEXBot file locations
 
-DEXBot log: dexbot.log in the same repository as Makefile
+**4.4.0.1** DEXBot log: dexbot.log in the same repository as Makefile
 - **4.4.1 DEXBot config:** `~/Library/Application Support/dexbot/config.yml`
 - **4.4.2 DEXBot log:** `dexbot.log` in the working directory (if you start dexbot from cli)
 - **4.4.3 DEXBot storage:** `~/Library/Application Support/dexbot/dexbot.sqlite`
