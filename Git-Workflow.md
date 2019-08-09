@@ -121,7 +121,7 @@ $ git merge codaone/devel
 ## **9.14** Trash your work and replace with upstream version
 **9.14.1** You can undo changes to a repository's commit history by `git revert` 
 
-**9.14.2** You can also use other undo commands such as `git checkout` and `git reset` to move the HEAD and branch reference pointers to a specific commit. `git revert` does not move the poiners but it will create a new "revert commit"
+**9.14.2** You can also use other undo commands such as `git checkout` and `git reset` to move the HEAD and branch reference pointers to a specific commit. `git revert` does not move the pointers but it will create a new "revert commit"
 
 **9.14.2.1** Example: to revert the changes indicated by the fourth last commit in HEAD, you can do:
 
