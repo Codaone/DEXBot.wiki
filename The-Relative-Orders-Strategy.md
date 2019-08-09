@@ -11,13 +11,13 @@
  
 **21.3.2** Additional methods will still be added, but the existing methods already enable a huge amount of possible configuration combinations from which to choose and experiment with. Here are the existing ones by category (not by actual order):
 
-### 21.4 Center Price (to be thought of as the reference price for placing own orders)
+### 21.4 Centre Price (to be thought of as the reference price for placing own orders)
 
 - [ ] **21.4.1** **[Center Price](https://github.com/Codaone/DEXBot/wiki/Fixed-Center-Price):** You can input any price value for _Quote asset_, which the bot will respect. "Measure center price from market orders" must be disabled for this method to be available
 
 - [ ] **21.4.2** **[Measure center price from market orders](https://github.com/Codaone/DEXBot/wiki/Dynamic-Center-Price):** means that each time new orders are placed, the market center price is calculated from the opposite orders in the market.
 
-- [ ] **21.4.3** **[Measurement depth](https://github.com/Codaone/DEXBot/wiki/Center-Price-from-Depth):** If zero, the center price is calculated from highest bid and lowest ask, regardless of the size of the orders. They might be dust orders, and thus give us poor information. If nonzero(n), the bid and ask prices (of which the center price is calculated) are the average prices you would get by selling n _quote_ or you would have to pay for buying n _quote_.
+- [ ] **21.4.3** **[Measurement depth](https://github.com/Codaone/DEXBot/wiki/Center-Price-from-Depth):** If zero, the centre price is calculated from highest bid and lowest ask, regardless of the size of the orders. They might be dust orders, and thus give us poor information. If nonzero(n), the bid and ask prices (of which the center price is calculated) are the average prices you would get by selling n _quote_ or you would have to pay for buying n _quote_.
 
 - [ ] **21.4.4** **[Center Price Offset based on asset balances](https://github.com/Codaone/DEXBot/wiki/Center-Price-Offset-Based-on-Asset-Balances):** This will move your center price up or down based on your asset balances and defined _Spread_. This helps keep your assets and order sizes balanced, and also helps coping with trending prices.
 
@@ -60,4 +60,4 @@
 
 **21.10** It is wise to start by experimenting with conservative parameters, like a 10-20% spread and 1-10% relative order size, and see if it makes any trades and any profit. Then gradually adjust values to more aggressive.
 
-**21.11** Please note that if you start the strategy one-sided, it could aggressively try to balance your portfolio. It shouldn't buy at stupid prices though. In any case, it might be better to manually aquire some of the other asset before starting the bot.
+**21.11** Please note that if you start the strategy one-sided, it could aggressively try to balance your portfolio. It shouldn't buy at stupid prices though. In any case, it might be better to manually acquire some of the other asset before starting the bot.
