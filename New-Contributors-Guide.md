@@ -22,7 +22,7 @@ This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, 
 
 ## 14.5 Development Process
 
-**14.5.1** This project cycle, is from the 1st of July 2019 - 31st December 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadhseet.
+**14.5.1** This project cycle, is from the 1st of July 2019 - 31st December 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadsheet.
 
 ## **14.6** Request a feature
 **14.6.1** Check in [issues](https://github.com/Codaone/DEXBot/issues) if someone already has requested the feature 
