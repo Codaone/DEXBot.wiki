@@ -4,7 +4,7 @@
 
 **18.1.1** Supported Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS)
 
-** **18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**
+** **18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages** Helpful article: https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3
 
 ## **18.2** Installation
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
@@ -37,10 +37,10 @@ $ dexbot-gui
 
 **18.5.4** You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
 
-**18.5.5** Use your "private key" not your web password for Crypto-Bridge for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client.
+**18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client.
 
 ## 18.6 Updating
-**18.6.1** Assuming you are on master branch:
+**18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
 ```
 $ cd ~/dexbot
 $ git pull
