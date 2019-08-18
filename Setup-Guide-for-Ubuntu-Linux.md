@@ -26,6 +26,30 @@ $ sudo add-apt-repository universe
 ```
 **18.4.2** NOTE: You don’t need to upgrade the system; the issue here is about the _range_ of packages available, not how new/old the packages are.
 
+**18.4.3** On Ubuntu 18.04 Bionic Beaver pip3 is not installed by default. Here's how to install it:
+
+**18.4.3.1** Start by updating the package list using the following command:
+```
+$ sudo apt update
+```
+
+**18.4.3.2** Use the following command to install pip for Python 3:
+```
+$ sudo apt install python3-pip
+```
+The above command will also install the dependencies required for building Python modules.
+
+**18.4.3.3** Once the installation is complete, verify the installation by checking the pip version:
+```
+$ pip3 --version
+```
+
+**18.4.3.4** The version number may vary, but it should look something like this:
+```
+Output
+pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+```
+
 ## 18.5 Running
 **18.5.1** Type the following command (without the $-sign) and press enter.
 ```
