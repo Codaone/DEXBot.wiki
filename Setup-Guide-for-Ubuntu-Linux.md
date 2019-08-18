@@ -41,6 +41,7 @@ $ dexbot-gui
 
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
+
 ```
 $ cd ~/dexbot
 $ git pull
