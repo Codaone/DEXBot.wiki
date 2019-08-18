@@ -53,10 +53,12 @@ $ make install-user
 **18.7.1.2** Extract the file into your folder of choice
 
 ## 18.7.2 Running
+
 **18.7.2.1** Double click either dexbot-cli or dexbot-gui executable
 
 ## 18.8 Updating
 **18.8.1** Remove the old version (no need to delete config and database files)
+
 **18.8.2** Repeat installation process
 
 ## 18.9 Troubleshooting
