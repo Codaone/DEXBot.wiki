@@ -61,7 +61,7 @@ $ dexbot-gui
 
 **18.5.4** You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
 
-**18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client.
+**18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client. See 43seconds onwards of this video to see how to find and copy your active private key: https://www.youtube.com/watch?time_continue=43&v=Rk9CI2sVNbs
 
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
