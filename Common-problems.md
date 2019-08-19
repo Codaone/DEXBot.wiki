@@ -2,6 +2,7 @@
 
 ## **3.1** Checklist
 - [ ] **3.1.1** Did you use active private key, not wallet password, when creating Worker
+               **3.1.1.1** How to find active private key pictorial guide: https://imgur.com/a/eOVOlg4
 - [ ] **3.1.2** Did you use a separate account for each Worker
 - [ ] **3.1.3** Did you write the whole asset name with prefix (BRIDGE.LTC, OPEN.ETH, BTS, USD, STEALTH, etc)
 - [ ] **3.1.4** Did you make sure the account holds both the assets to be traded
