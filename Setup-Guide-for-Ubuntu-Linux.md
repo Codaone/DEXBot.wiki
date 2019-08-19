@@ -63,8 +63,7 @@ $ dexbot-gui
 
 **18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client. See 43seconds onwards of this video to see how to find and copy your active private key: https://www.youtube.com/watch?time_continue=43&v=Rk9CI2sVNbs
 
-**18.5.6** Picture Tutorial for Finding Private Active Key in Wallet. Webwallet or Downloaded Client: View the tutorial pictures here: https://imgur.com/a/eOVOlg4
-
+**18.5.6** See the [BitShares Active Private Key Guide here](https://github.com/Codaone/DEXBot/wiki/BitShares-Active-Private-Key-Guide) for finding your private active key in your BitShares wallet. 
 
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
