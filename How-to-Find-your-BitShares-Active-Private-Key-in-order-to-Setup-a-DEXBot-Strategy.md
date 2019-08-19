@@ -32,7 +32,7 @@ Here is an (incomplete) list of wallet host websites you can use to create your 
 
 **23.2.2** Click on the padlock to unlock your wallet:
 
-<a href="https://ibb.co/TMJTvPf"><img src="https://i.ibb.co/LdBPk9F/active-private-key-tut-step-2.png" alt="active-private-key-tut-step-2" border="0"></a><br /><a target='_blank' href='https://nl.imgbb.com/'>upload photos</a><br />
+<a href="https://ibb.co/TMJTvPf"><img src="https://i.ibb.co/LdBPk9F/active-private-key-tut-step-2.png" alt="active-private-key-tut-step-2" border="0"></a>
 
 
 
