@@ -19,7 +19,7 @@ $ make install-user
 **18.3** If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
 
 ### 18.4 Missing packages
-# **18.4.1** On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository:
+#### **18.4.1** On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository:
 ```
 $ sudo apt-get install -y software-properties-common
 $ sudo add-apt-repository universe
