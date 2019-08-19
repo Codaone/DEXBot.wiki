@@ -5,7 +5,7 @@
 **23.1.1** You will need a BitShares account already set up to use DEXBot. If you don't have one yet you can set one up via multiple platforms. Any BitShares account you create on any of these platforms is cross-compatible with all the others as they all create the account on the BitShares Blockchain.
 Here is an (incomplete) list of wallet host websites you can use to create your BitShares account: 
 
-[BitShares.org](wallet.bitshares.org)
+[BitShares.org "Official" Wallet](wallet.bitshares.org)
 
 [OpenLedger](https://openledger.io/)
 
