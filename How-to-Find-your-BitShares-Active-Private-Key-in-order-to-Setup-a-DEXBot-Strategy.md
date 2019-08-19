@@ -41,7 +41,7 @@ Here is an (incomplete) list of wallet host websites you can use to create your 
 
 **22.2.5** Click on the "hamburger" menu in the top-right corner:
 
-<a href="https://ibb.co/qpqMR44"><img src="https://i.ibb.co/RcrpCMM/active-key-tut-step-5.png" alt="active-key-tut-step-5" border="0"></a><br /><a target='_blank' href='https://nl.imgbb.com/'>foto upload site</a><br />
+<a href="https://ibb.co/qpqMR44"><img src="https://i.ibb.co/RcrpCMM/active-key-tut-step-5.png" alt="active-key-tut-step-5" border="0"></a>
 
 **22.2.6** Click on "Permissions":
 
