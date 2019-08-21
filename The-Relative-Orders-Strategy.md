@@ -1,5 +1,7 @@
 # 21.0 The Relative Orders Strategy
 
+<a href="https://ibb.co/hX3q4yK"><img src="https://i.ibb.co/KNT1fX9/Relative-Orders.png" alt="Relative-Orders" border="0"></a>
+
 **21.1** This strategy places a buy order below the center price and a sell order above the center price. When both orders fill, the account will have a little more of both assets, as it will have sold for more than it bought. The strategy adds liquidity close to the current price, and so serves traders wanting to buy or sell right now with as little slippage as possible.
 
 **21.2** This strategy practically requires the bot to be online constantly. If you run the bot on a laptop, consider the 
