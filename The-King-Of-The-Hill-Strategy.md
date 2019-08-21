@@ -8,7 +8,7 @@
 
 **24.3.1** KOTH Modes: "Buy and Sell", "Buy Only", "Sell Only"
 
-**24.3.2** Lower bound: The lowest price that the worker should place sell orders. DEXBot will not place sell orders below this price.
+**24.3.2** Lower bound: The lowest price that the worker should place sell orders. This DEXBot worker will not place sell orders below this price.
 
 **24.3.3** Upper bound: The highest price that the worker should place buy orders. DEXBot will not place buy orders above this price.
 
@@ -23,3 +23,9 @@
 **24.3.8** Ignore smaller sell orders: Enter the maximum sell order size that the user wants the worker to ignore. If no threshold is set, the workers own sell order sizes will be used as the threshold and any other sell orders smaller than the workers own sell orders will be ignored.
 
 **24.3.9** Minimum Order Lifetime: The minimum number of seconds before the worker can cancel and re-place orders.
+
+## 24.4 When to use King Of The Hill
+
+**24.4.1** KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread. 
+
+**22.4.2** KOTH has 3 modes; buy only, sell only and buy&sell. Buy&Sell mode can be used to perform very similarly to a Relative Orders Strategy with a spread that is always slightly lower than the next-best competitor.
