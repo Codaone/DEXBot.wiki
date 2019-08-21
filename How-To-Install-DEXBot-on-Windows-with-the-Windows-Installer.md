@@ -2,12 +2,12 @@
 
 **25.1** **Step 1** - Navigate to the Main DEXBot Github Page, https://github.com/Codaone/DEXBot:
 
-![](<a href="https://ibb.co/31d6nzp"><img src="https://i.ibb.co/y0PvrS6/Navigate-to-dexbot-github.png" alt="Navigate-to-dexbot-github" border="0"></a>)
+(<a href="https://ibb.co/31d6nzp"><img src="https://i.ibb.co/y0PvrS6/Navigate-to-dexbot-github.png" alt="Navigate-to-dexbot-github" border="0"></a>)
 
 
 **25.2** **Step 2** - Scroll down the page and click "here":
 
-![](<a href="https://ibb.co/dBfwWr3"><img src="https://i.ibb.co/y0NcfXM/scroll-down-and-click-here.png" alt="scroll-down-and-click-here" border="0"></a>)
+(<a href="https://ibb.co/dBfwWr3"><img src="https://i.ibb.co/y0NcfXM/scroll-down-and-click-here.png" alt="scroll-down-and-click-here" border="0"></a>)
 
 **25.3** **Step 3** - You will land on a page of the latest release (At time of writing the latest release is 0.15.1 but when using this guide the latest release may be a later version. Step 2 (25.2) will always take you to the page of the latest release):
 
