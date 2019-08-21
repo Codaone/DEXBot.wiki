@@ -1,4 +1,4 @@
-#**27.0* How To Vote On BitShares and Support DEXBot
+# 27.0 How To Vote On BitShares and Support DEXBot
 
 **27.0.1** DEXBot is funded by the BitShares blockchain via a "Worker Proposal" (WP). Holders of bts vote for projects that they want to fund. To get funding, a Worker Proposal must receive more votes than the "Refund400k" Worker Proposal. Refund400k tells the blockchain not to fund any WP's with fewer votes and send any leftover funding back to the Reserve Pool.
 
