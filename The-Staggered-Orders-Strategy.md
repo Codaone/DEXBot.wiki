@@ -1,6 +1,6 @@
 # 22.0 The Staggered Orders Strategy
 
-<a href="https://ibb.co/M1RfBG5"><img src="https://i.ibb.co/fNC9DnG/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
+<a href="https://ibb.co/RPRwtXL"><img src="https://i.ibb.co/k0NCzLY/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
 
 **22.0.1** Places a large amount of buy and sell orders at certain intervals, covering the orderbook from very low prices to very high prices. 
 
