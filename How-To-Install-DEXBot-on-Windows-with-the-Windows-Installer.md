@@ -48,3 +48,5 @@
 **25.12** **Step 12** - To run DEXBot at a later date, a DEXBot Desktop Shortcut will have been created. Simply double click the Desktop Shortcut to Launch:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/tKHTQ9t/Click-desktop-shortcut.png" alt="Click-desktop-shortcut" border="0"></a>
+
+**25.13** You will then need to launch DEXBot and create an Uptick Wallet. See [this pictorial guide here.](https://github.com/Codaone/DEXBot/wiki/Uptick-Wallet-Guide)
