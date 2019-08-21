@@ -1,5 +1,7 @@
 # 24.0 The King Of The Hill Strategy,  "KOTH"
 
+<a href="https://ibb.co/8rMtG8T"><img src="https://i.ibb.co/v31Rfzg/King-of-The-Hill.png" alt="King-of-The-Hill" border="0"></a>
+
 **24.1** This strategy tries to be "King of the Hill" and always have the highest bid and/or the lowest ask. KOTH can be used with buy orders only, sell orders only or with both buy+sell orders according to user configuration.
 
 **24.2** This strategy requires the DEXBot worker to be always running. The order book on the user-selected market will always be updating with the best bids and asks always changing. KOTH needs to be running in order to beat those other orders.
