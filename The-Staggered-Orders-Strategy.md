@@ -1,5 +1,7 @@
 # 22.0 The Staggered Orders Strategy
 
+<a href="https://ibb.co/jWFdV5b"><img src="https://i.ibb.co/X3T9y4j/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
+
 **22.0.1** Places a large amount of buy and sell orders at certain intervals, covering the orderbook from very low prices to very high prices. 
 
 **22.0.2** The range is supposed to cover all conceivable prices for as long as the user intends to run the strategy. That could be from -100x to +100x (-99% to +10000%). 
