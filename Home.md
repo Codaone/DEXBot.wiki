@@ -15,5 +15,5 @@
 
 **1.5.2** * **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
 
-**1.5.3** [King of The Hill] KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread.
+**1.5.3** [King of The Hill](https://github.com/Codaone/DEXBot/wiki/The-King-Of-The-Hill-Strategy). KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread.
 
