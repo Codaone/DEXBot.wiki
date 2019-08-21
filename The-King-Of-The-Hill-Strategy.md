@@ -28,4 +28,4 @@
 
 **24.4.1** KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread. 
 
-**22.4.2** KOTH has 3 modes; buy only, sell only and buy&sell. Buy&Sell mode can be used to perform very similarly to a Relative Orders Strategy with a spread that is always slightly lower than the next-best competitor.
+**24.4.2** KOTH has 3 modes; buy only, sell only and buy&sell. Buy&Sell mode can be used to perform very similarly to a Relative Orders Strategy with a spread that is always slightly lower than the next-best competitor.
