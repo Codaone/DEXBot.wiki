@@ -5,7 +5,7 @@
 https://github.com/bitshares/uptick
 
 
-**26.2** The first time you launch DEXBot you will need be asked to create an Uptick Wallet encryption password, which will be used to unlock DEXBot every time you close and re-launch DEXBot.
+**26.2** The first time you launch DEXBot you will be asked to create an Uptick Wallet encryption password, which will be used to unlock DEXBot every time you close and re-launch DEXBot.
 
 **26.2.1** Click "Unlock Wallet" on the DEXBot GUI Home Page:
 
