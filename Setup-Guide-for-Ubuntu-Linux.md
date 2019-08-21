@@ -19,11 +19,15 @@ $ make install-user
 **18.3** If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
 
 ### 18.4 Missing packages
-**18.4.1** On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository:
+
+**18.4.1** On some Ubuntu systems, it will complain about missing packages; you first need to make sure you have the universe repository. And also have the Requirements.txt installed. Here's how:
 ```
 $ sudo apt-get install -y software-properties-common
 $ sudo add-apt-repository universe
+$ pip install -r requirements.txt
 ```
+If this doesn't solve the missing packages issue, proceed to **18.4.2**
+
 **18.4.2** NOTE: You don’t need to upgrade the system; the issue here is about the _range_ of packages available, not how new/old the packages are.
 
 #### **18.4.3** On Ubuntu 18.04 Bionic Beaver pip3 is not installed by default. Here's how to install it:
