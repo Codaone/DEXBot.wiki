@@ -23,6 +23,8 @@
 
 - [ ] **21.4.5** **Manual center:** You can add an additional offset to move the orders up or down if you think the market is trending. This is independent of the aforementioned automatic offset; you can use either or both. Be careful with this as it could cause the bot to sell everything.
 
+- [ ] **21.4.6** **Last Filled Order Price as New Centre Price:** This tickbox will wait until the worker has made at least one trade, and from then on will use the workers last filled order as the centre price. (Feature added in v0.15.5)
+
 ### 21.5 Spread
 
 - [ ] 21.5.1** **[Fixed Spread](https://github.com/Codaone/DEXBot/wiki/Fixed-Spread):** "Dynamic spread" must be disabled for this option to be available. Spread means _how many percent higher will your ask be than your bid_, so you can use numbers bigger than 100%.
