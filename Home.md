@@ -2,7 +2,7 @@
 
 **1.02** DEXBot Market Making User Guide: https://medium.com/@CryptoKong123/market-making-dexbot-user-guide-ae7b5808b3b6
 
-**1.03** What is DEXBot? DEXBot is an open souce Market Making Bot that places trades on the BitShares Decentralised Exchange (DEX).
+**1.03** What is DEXBot? DEXBot is an open source Market Making Bot that places trades on the BitShares Decentralised Exchange (DEX).
 
 <a href="https://ibb.co/bgKt96W"><img src="https://i.ibb.co/rGw9rQ7/bitshares-bts-cny-ui.png" alt="bitshares-bts-cny-ui" border="0"></a>
 
