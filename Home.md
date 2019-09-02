@@ -4,6 +4,8 @@
 
 **1.03** What is DEXBot? DEXBot is an open source Market Making Bot that places trades on the BitShares Decentralised Exchange (DEX).
 
+<a href="https://ibb.co/y08KSs5"><img src="https://i.ibb.co/0qf1tJZ/dexbot-demo-mod-worker.png" alt="dexbot-demo-mod-worker" border="0"></a>
+
 <a href="https://ibb.co/bgKt96W"><img src="https://i.ibb.co/rGw9rQ7/bitshares-bts-cny-ui.png" alt="bitshares-bts-cny-ui" border="0"></a>
 
 <a href="https://ibb.co/2srJqpx"><img src="https://i.ibb.co/VQG6VkR/DEXBot-example.png" alt="DEXBot-example" border="0"></a>
