@@ -25,7 +25,7 @@
 
 <a href="https://ibb.co/hX3q4yK"><img src="https://i.ibb.co/KNT1fX9/Relative-Orders.png" alt="Relative-Orders" border="0"></a>
 
-**1.5.2** * **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
+**1.5.2** **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
 
 <a href="https://ibb.co/RPRwtXL"><img src="https://i.ibb.co/k0NCzLY/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
 
