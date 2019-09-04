@@ -6,7 +6,7 @@
 
 ** **18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**.  [See this helpful guide for installing and using a virtualenv with python3.](https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3)
 
-## **18.2** Installation
+## **18.2** Installation for GUI
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
 
 **18.2.2** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
@@ -16,7 +16,13 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
-**18.3** If you just want the CLI version without graphics (which will work on more systems), instead of `make install-user` do `pip3 install --user -e .` (the dot included)
+# **18.3** Installation for CLI only 
+**18.3.1** If you just want the CLI version without graphics (which will work on more systems):
+```
+$ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
+$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ cd dexbot   
+$ pip3 install --user -e .                  (the dot included)
 
 ### 18.4 Missing packages
 
@@ -60,10 +66,21 @@ python3 -m pip
 install alembic
 ```
 ## 18.5 Running
-**18.5.1** Type the following command (without the $-sign) and press enter.
+**18.5.1** To run with GUI Type the following command (without the $-sign) and press enter.
 ```
 $ dexbot-gui
 ```
+**18.5.1.1** To run with CLI Type the following command (without the $-sign) and press enter:
+```
+$ dexbot-cli configure
+```
+and follow the setup.
+
+**18.5.1.2** To run a previously setup worker with cli, type:
+```
+$ dexbot-cli run
+```
+
 **18.5.2** The bot writes a log file in the same working directory. If you are running the GUI you can watch the output with: `tail -f ~/.local/share/dexbot/dexbot.log` (write in a separate command-line and press Enter)
 
 **18.5.3** A local API node can be configured in `~/.config/dexbot/config.yml`.
