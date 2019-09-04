@@ -16,7 +16,7 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
-# **18.3** Installation for CLI only 
+## **18.3** Installation for CLI only 
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
