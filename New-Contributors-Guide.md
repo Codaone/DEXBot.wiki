@@ -9,7 +9,7 @@
 
 **14.2** Information about the Worker Proposal 3 that is funding this project can be found  [here](https://www.dexbot.info/2019/06/04/dexbot-worker-proposal-wp3/)
 
-*14.3** Key project members are:
+**14.3** Key project members are:
 * **14.3.1** Project Manager: @permie
 * **14.3.2** Lead Developer: @octomatic
 * **14.3.3** Supporting Developer: @vvk123
