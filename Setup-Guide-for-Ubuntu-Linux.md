@@ -10,6 +10,7 @@
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
 
 **18.2.2** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
+
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
@@ -25,6 +26,7 @@ $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ pip3 install --user -e .                  (the dot included)
+```
 
 ### 18.4 Missing packages
 
