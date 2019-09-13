@@ -4,7 +4,15 @@
 
 **18.1.1** Supported Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS)
 
-** **18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages**.  [See this helpful guide for installing and using a virtualenv with python3.](https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3)
+**18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages.  [See this helpful guide for installing and using a virtualenv with python3.](https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3)
+
+**18.1.3** When running in a virtual environment you may need to install PyQt5 manually. Type:
+```
+pip3 install --user pyqt5
+sudo apt-get install python3-pyqt5
+sudo apt-get install pyqt5-dev-tools
+sudo apt-get install qttools5-dev-tools
+``` 
 
 ## **18.2** Installation for GUI
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
