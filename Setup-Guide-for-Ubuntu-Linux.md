@@ -24,6 +24,13 @@ $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
+$ pip3 install --user pyqt5
+$ sudo apt-get install python3-pyqt5
+$ sudo apt-get install pyqt5-dev-tools
+$ sudo apt-get install qttools5-dev-tools
+$ sudo apt-get install -y software-properties-common
+$ sudo add-apt-repository universe
+$ pip install -r requirements.txt
 ```
 
 ## **18.3** Installation for CLI only 
