@@ -136,12 +136,12 @@ New code to manage and rewrite.
 
 Below are methods that we may want to extract into separate classes. This is not a comprehensive list without errors, but acts as a guideline. 
 
-# general market ->  Bitshares Price Query Engine or External price Query Engine
-# GUI slider if not strategy logic, should be in display logic. 
-# filtered market for into Filter data utility class
-# order execution into  Order Engine
-# datalogger
-# config class (already complete)
+### general market ->  Bitshares Price Query Engine or External price Query Engine
+### GUI slider if not strategy logic, should be in display logic. 
+### filtered market for into Filter data utility class
+### order execution into  Order Engine
+### datalogger
+### config class (complete)
 
 class StrategyBase(Storage, StateMachine, Events):
 
