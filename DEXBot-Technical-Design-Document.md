@@ -11,34 +11,6 @@ Speed Optimization - pybitshares, i/o vs cpu bound code
 Architecture Refactor
 Prior to refactoring, we did an analysis of existing code to see what the state of project is currently at. The code reviewed in this document is for existing Strategies Infrastructure as per DEXBot release 0.10.1. The tools in this document can be used for any part of the project and is highly encouraged on a regular basis to make an assessment of what code can be improved and for fixing potential “red flag” areas. 
 
-Results from the Wily Report
-
-Wily is a Python application for tracking, reporting on timing and complexity in tests and applications. Wily uses git to go through each revision (commit) in a branch and run complexity and code-analysis metrics over the code. You can use this to limit your code or report on trends for complexity, length etc. Wily Ranking has “A” being most maintainable and Index from 0-100 where 100 is most maintainable. So with 2 of the strategies listed as “C” grade, we have a lot we can improve on here. 
-
-wily report strategies/base.py  rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ C                         │ 8.57007 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-wily report strategies/relative_orders.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ A                         │ 41.5708 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
- wily report strategies/staggered_orders.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ C                         │ 0 (0)                   │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-
-This is the current core UML structure for the DEXBot strategies: View in PDF in Detail 
-
 <a href="https://ibb.co/hVxWkK4"><img src="https://i.ibb.co/WfNyQcM/DEXBot-UML-Structure.png" alt="DEXBot-UML-Structure" border="0"></a>
 
 In the diagram, we see the StrategyBase is one giant bloated base strategy class which does all of the following: 
@@ -98,10 +70,7 @@ Additional Refactoring of User Facing Elements
 
 Dexbot has the UI layer already implemented with MVC for the GUI. The work for the GUI is sufficiently abstracted and easy to understand for extension.  However the CLI still has some more room for package improvement.
 
- Some TODO items  for CLI Refactor: 
-Package all CLI view/controller files into their own directory
-Upgrading Whiptail to a more robust cli
-
+ 
 Extensibility for future strategies and frameworks
 
 Improving Readability and New Strategy Development
@@ -144,8 +113,6 @@ Multiple configurations for node access:
 Websocket Async Calls to nodes. See Appendix B for benchmark tests to show speed difference between pybitshares vs websocket for a simple ticker query
 
 
-PyBitshares Library Modification or Strike out on our own terms?
-
 Currently, Dexbot has relies on PyBitshares to handle all market data and order handling. 
 
 Advantages of pybitshares:
@@ -166,14 +133,6 @@ Asyncio should be restricted to Network IO.
 Disadvantages:
 We will need to selectively refactor and adopt websocket async for price queries and have better node management
 New code to manage and rewrite.
-
-What are our options? 
-Fork pybitshares and manage it ourselves
-Write only a few selected, new asynchronous websocket queries to handle low-latency requests, for faster order handling and order book queries. 
-
-I Prefer option B
-Appendix A. BaseStrategy Methods to Factor Out
-The Base strategy right now handles the trade storage, account information and handles trades. 
 
 Below are methods that we may want to extract into separate classes. This is not a comprehensive list without errors, but acts as a guideline. 
 
@@ -276,9 +235,6 @@ class StrategyBase(Storage, StateMachine, Events):
     def update_gui_profit(self):
 
 
-
-
-
 Appendix B. Benchmark speed tests websocket(s) vs bitshares
 
 “Python is a great language. But it can be slow compared to other languages for certain types of tasks. If applied appropriately, optimization may reduce program runtime or memory consumption considerably. But this often comes at a price. Optimization can be time consuming and the optimized program may be more complicated. This, in turn, means more maintenance effort. How do you find out if it is worthwhile to optimize your program?.... The answer is measure, measure, measure”
@@ -315,45 +271,6 @@ One other option to investigate to further speed up Async is UVloop (2-4x speed 
 <a href="https://ibb.co/hmJZ8Rh"><img src="https://i.ibb.co/VqcQBWr/sankeviz2.png" alt="sankeviz2" border="0"></a><br /><a target='_blank' href='https://nl.imgbb.com/'>gratis plaatjes uploaden</a><br />  
 
 Appendix C. Code complexity analysis
-
-Additional Wily Results. Ranking with A being most maintainable and Index from 0-100 where 100 is most maintainable.
-
-wily report strategies/base.py  rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ C                         │ 8.57007 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-wily report strategies/relative_orders.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ A                         │ 41.5708 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
- wily report strategies/staggered_orders.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ C                         │ 0 (0)                   │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-wily report strategies/echo.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ A                         │ 70.0638 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-wily report strategies/strategy_template.py rank mi
------------History for ('rank', 'mi')------------
-╒════════════╤════════════╤════════════╤═══════════════════════════╤═════════════════════════╕
-│ Revision   │ Author     │ Date       │ Maintainability Ranking   │ Maintainability Index   │
-╞════════════╪════════════╪════════════╪═══════════════════════════╪═════════════════════════╡
-│ 99d3793    │ Local User │ 2019-03-25 │ A                         │ 67.3316 (0)             │
-╘════════════╧════════════╧════════════╧═══════════════════════════╧═════════════════════════╛
-
 
 
 Appendix C. How to setup Snakeviz for DEXBot profiling on linux/osx
