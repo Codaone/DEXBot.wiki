@@ -14,6 +14,8 @@ sudo apt-get install pyqt5-dev-tools
 sudo apt-get install qttools5-dev-tools
 ``` 
 
+**18.1.2.2** DEXBot recommends using Ubuntu 18.04 to have all the necessary libraries for DEXBot pre-installed. It is not recommended, but if you wish to use a different flavour of Linux please download python 3.6 directly from https://www.python.org/downloads/release/python-360/
+
 ## **18.2** Installation for GUI
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
 
