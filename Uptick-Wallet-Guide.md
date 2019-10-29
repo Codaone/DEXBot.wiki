@@ -47,7 +47,7 @@ https://github.com/bitshares/uptick
 
 ## 26.4 For Linux
 
-**26.4.1** Here instructions for linux:
+**26.4.1** Here instructions to delete the uptick wallet in order to start-over for linux:
 
 ```
 $ cd ~
