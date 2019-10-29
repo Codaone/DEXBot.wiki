@@ -44,3 +44,12 @@ https://github.com/bitshares/uptick
 **26.3.6** To delete the Uptick Wallet click through the the AppData > Fabian Schuch > bitshares folder, and delete the "bitshares.sqlite" file (it will be created again when you next run DEXBot):
 
 <a href="https://ibb.co/2qDwhWM"><img src="https://i.ibb.co/p2tgwbK/delete-this-sqlite-file.png" alt="delete-this-sqlite-file" border="0"></a><br />
+
+## 26.4 For Linux
+
+**26.4.1** Here instructions for linux:
+
+'''cd ~
+find ./ -name bitshares.sqlite
+cd ~/.local/share/bitshares/
+rm bitshares.sqlite'''
