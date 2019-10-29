@@ -50,8 +50,8 @@ https://github.com/bitshares/uptick
 **26.4.1** Here instructions for linux:
 
 ```
-cd ~
-find ./ -name bitshares.sqlite
-cd ~/.local/share/bitshares/
-rm bitshares.sqlite
+$ cd ~
+$ find ./ -name bitshares.sqlite
+$ cd ~/.local/share/bitshares/
+$ rm bitshares.sqlite
 ```
