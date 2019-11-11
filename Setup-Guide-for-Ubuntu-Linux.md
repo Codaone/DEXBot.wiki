@@ -49,6 +49,16 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ pip3 install --user -e .                  (the dot included)
 ```
+Possible Additional Needed Commands:
+```
+$ pip3 install --user pyqt5
+$ sudo apt-get install python3-pyqt5
+$ sudo apt-get install pyqt5-dev-tools
+$ sudo apt-get install qttools5-dev-tools
+$ sudo apt-get install -y software-properties-common
+$ sudo add-apt-repository universe
+$ pip install -r requirements.txt
+```
 
 ### 18.4 Missing packages
 
