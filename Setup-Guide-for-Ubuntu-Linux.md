@@ -43,6 +43,16 @@ $ pip install -r requirements.txt
 ## **18.3** Installation for CLI only 
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 
+For Ubuntu 18.04.3:
+```
+sudo add-apt-repository universe
+sudo apt-get install python3-pip libssl-dev
+git clone https://github.com/Codaone/DEXBot.git dexbot
+cd dexbot
+pip3 install -r requirements.txt
+pip3 install --user -e .
+```
+For other Linux:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
@@ -107,17 +117,17 @@ install alembic
 ## 18.5 Running
 **18.5.1** To run with GUI Type the following command (without the $-sign) and press enter.
 ```
-$ dexbot-gui
+$ ~/.local/bin/dexbot-gui
 ```
 **18.5.1.1** To run with CLI Type the following command (without the $-sign) and press enter:
 ```
-$ dexbot-cli configure
+$ ~/.local/bin/dexbot-cli configure
 ```
 and follow the setup.
 
 **18.5.1.2** To run a previously setup worker with cli, type:
 ```
-$ dexbot-cli run
+$ ~/.local/bin/dexbot-cli run
 ```
 
 **18.5.2** The bot writes a log file in the same working directory. If you are running the GUI you can watch the output with: `tail -f ~/.local/share/dexbot/dexbot.log` (write in a separate command-line and press Enter)
