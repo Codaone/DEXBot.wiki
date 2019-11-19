@@ -43,7 +43,7 @@ $ pip install -r requirements.txt
 ## **18.3** Installation for CLI only 
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 
-For Ubuntu 18.04.3:
+For Ubuntu 18.04 LTS:
 ```
 $ sudo add-apt-repository universe
 $ sudo apt-get install python3-pip libssl-dev
