@@ -111,8 +111,7 @@ pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 
 **18.4.3.5** Sometimes when installing DEXBot v0.15.5 and above users will need to install the "alembic" module. Type:
 ```
-python3 -m pip
-install alembic
+$ python3 -m pip install alembic
 ```
 ## 18.5 Running
 **18.5.1** To run with GUI Type the following command (without the $-sign) and press enter.
