@@ -52,7 +52,7 @@ $ cd dexbot
 $ pip3 install -r requirements.txt
 $ pip3 install --user -e .
 ```
-For other Linux:
+For other Ubuntu versions:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
