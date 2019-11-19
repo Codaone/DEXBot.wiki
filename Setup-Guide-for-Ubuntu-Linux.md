@@ -1,12 +1,14 @@
 # 18.0 Setup Guide for Ubuntu Linux
 
-**18.1** Tested on Ubuntu 16.04 LTS, but should work on other Debian based distribution of similar age. Ubuntu 14.04 is not supported.
+**18.1** Supported on Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS).
 
-**18.1.1** Supported Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS)
+**18.1.1** It should work on other Debian based distribution of similar age. Ubuntu 14.04 is unsupported.
 
-**18.1.2** NOTE: when you run dexbot on a linux vps with a non root user you must run the setup from a virtual env. You cannot run the setup otherwise because you won't have write access to dist-packages.  [See this helpful guide for installing and using a virtualenv with python3.](https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3)
+**18.1.2** NOTE: When you run dexbot on a linux vps with a non root user you must run the setup from a virtualenv tool, you cannot run the setup otherwise because you won't have write access to dist-packages.  
 
-**18.1.2.1** When running in a virtual environment or on a Virtual Private Server you may need to install PyQt5 manually. Type:
+[See this helpful guide for installing and using a virtualenv with python3.](https://help.dreamhost.com/hc/en-us/articles/115000695551-Installing-and-using-virtualenv-with-python-3)
+
+**18.1.2.1** When running in a virtual environment using virtualenv tool or on a virtual private Server you may need to install PyQt5 manually. Type:
 ```
 $ pip3 install --user pyqt5
 $ sudo apt-get install python3-pyqt5
@@ -14,14 +16,17 @@ $ sudo apt-get install pyqt5-dev-tools
 $ sudo apt-get install qttools5-dev-tools
 ``` 
 
-**18.1.2.2** DEXBot recommends using Ubuntu 18.04 to have all the necessary libraries for DEXBot pre-installed. It is not recommended, but if you wish to use a different flavour of Linux please download python 3.6 directly from https://www.python.org/downloads/release/python-360/
+**18.1.2.2** DEXBot recommends using Ubuntu 18.04 to have all the necessary libraries for DEXBot pre-installed. 
 
+If you wish to use a different flavor of Linux you need to download python 3.6 directly from https://www.python.org/downloads/release/python-360/
+ 
 ## **18.2** Installation for GUI
+
 **18.2.1** Bring up a terminal with CTRL + Alt + T.
 
 **18.2.2** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 
-Necessary commands:
+Installation steps for GUI:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
@@ -41,6 +46,7 @@ $ pip install -r requirements.txt
 ```
 
 ## **18.3** Installation for CLI only 
+
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 
 For Ubuntu 18.04 LTS:
