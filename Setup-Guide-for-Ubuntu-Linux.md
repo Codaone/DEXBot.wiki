@@ -8,10 +8,10 @@
 
 **18.1.2.1** When running in a virtual environment or on a Virtual Private Server you may need to install PyQt5 manually. Type:
 ```
-pip3 install --user pyqt5
-sudo apt-get install python3-pyqt5
-sudo apt-get install pyqt5-dev-tools
-sudo apt-get install qttools5-dev-tools
+$ pip3 install --user pyqt5
+$ sudo apt-get install python3-pyqt5
+$ sudo apt-get install pyqt5-dev-tools
+$ sudo apt-get install qttools5-dev-tools
 ``` 
 
 **18.1.2.2** DEXBot recommends using Ubuntu 18.04 to have all the necessary libraries for DEXBot pre-installed. It is not recommended, but if you wish to use a different flavour of Linux please download python 3.6 directly from https://www.python.org/downloads/release/python-360/
@@ -45,12 +45,12 @@ $ pip install -r requirements.txt
 
 For Ubuntu 18.04.3:
 ```
-sudo add-apt-repository universe
-sudo apt-get install python3-pip libssl-dev
-git clone https://github.com/Codaone/DEXBot.git dexbot
-cd dexbot
-pip3 install -r requirements.txt
-pip3 install --user -e .
+$ sudo add-apt-repository universe
+$ sudo apt-get install python3-pip libssl-dev
+$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ cd dexbot
+$ pip3 install -r requirements.txt
+$ pip3 install --user -e .
 ```
 For other Linux:
 ```
