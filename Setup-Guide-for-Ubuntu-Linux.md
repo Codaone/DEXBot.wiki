@@ -2,7 +2,7 @@
 
 **18.1** Supported on Ubuntu versions: 16.04 LTS and newer (tested on Ubuntu 16.04 LTS and Ubuntu 18.04 LTS).
 
-**18.1.1** It should work on other Debian based distribution of similar age. Ubuntu 14.04 is unsupported.
+**18.1.1** It should work on other Debian based distribution of similar age. **Ubuntu 14.04 is unsupported**.
 
 **18.1.2** NOTE: When you run dexbot on a linux vps with a non root user you must run the setup from a virtualenv tool, you cannot run the setup otherwise because you won't have write access to dist-packages.  
 
@@ -26,15 +26,14 @@ If you wish to use a different flavor of Linux you need to download python 3.6 d
 
 **18.2.2** Copy and paste the following commands into the terminal one line at a time and press Enter. Don't copy the $-sign, as it just signifies that you run the command as a normal user - not superuser.
 
-Installation steps for GUI:
+Installation steps for **GUI**:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
-
-Possible Additional Needed Commands:
+Possible additional needed commands in case some packages are missing:
 ```
 $ pip3 install --user pyqt5
 $ sudo apt-get install python3-pyqt5
@@ -45,7 +44,7 @@ $ sudo add-apt-repository universe
 $ pip install -r requirements.txt
 ```
 
-## **18.3** Installation for CLI only 
+## **18.3** Installation for **CLI **(only):
 
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 
