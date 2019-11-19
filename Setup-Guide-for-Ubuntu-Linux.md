@@ -44,7 +44,7 @@ $ sudo add-apt-repository universe
 $ pip install -r requirements.txt
 ```
 
-## **18.3** Installation for **CLI **(only):
+## **18.3** Installation for CLI (only):
 
 **18.3.1** If you just want the CLI version without graphics (which will work on more systems):
 
@@ -64,7 +64,7 @@ $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot   
 $ pip3 install --user -e .                  (the dot included)
 ```
-Possible Additional Needed Commands:
+Possible additional needed commands in case some packages are missing:
 ```
 $ pip3 install --user pyqt5
 $ sudo apt-get install python3-pyqt5
