@@ -1,5 +1,11 @@
 # **1.01** Welcome to the DEXBot wiki!
 
+How to install DEXBot for Linux: https://github.com/Codaone/DEXBot/wiki/Setup-Guide-for-Ubuntu-Linux
+
+How to install DEXBot for Windows: https://github.com/Codaone/DEXBot/wiki/Setup-Guide-for-Windows
+
+How to install DEXBot for MacOS: https://github.com/Codaone/DEXBot/wiki/Setup-Guide-for-Mac-OS-X-10.12-or-higher
+
 **1.02** DEXBot Market Making User Guide: https://medium.com/@CryptoKong123/market-making-dexbot-user-guide-ae7b5808b3b6
 
 **1.03** What is DEXBot? DEXBot is an open source Market Making Bot that places trades on the BitShares Decentralised Exchange (DEX).
