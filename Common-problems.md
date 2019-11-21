@@ -94,3 +94,14 @@ This also enables experimentation with different versions. See this guide for ho
 - [Working with Python Virtual Environments ](https://realpython.com/courses/working-python-virtual-environments/)
 - [Python Virtual Environments, A Primer](https://realpython.com/python-virtual-environments-a-primer/)
 - [Installing Ubuntu to run DEXBot. Can be used on MacOS or Windows using VirtualBox](https://medium.com/@CryptoKong123/en-how-to-install-linux-ubuntu-16-04-and-then-dexbot-b6c7f5b38c63)
+
+## **3.14** Requirements.txt dependency issues
+The uptick module is dependent on 4 other modules which must be installed in the following order. Any incompatible requirement may cause both uptick wallet as well dexbot to be non-functional. 
+Order of install: 1. requests 2. graphenelib 3. bitshares 4. uptick.
+
+## **3.15** raise MissingKeyError Issue
+If an error such as ```raise MissingKeyError, graphenecommon.exceptions.MissingKeyError``` occurs, it is possible the keys in the uptick wallet were corrupted. To reset the uptick wallet,
+
+$ uptick wipe wallet
+
+Then re-add your keys. Uptick manual here: https://uptick.readthedocs.io
