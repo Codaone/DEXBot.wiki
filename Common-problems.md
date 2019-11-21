@@ -90,10 +90,17 @@ DEXBot is currently running on a minimum version of python3.6. If you have troub
 
 ## **3.13** Virtual Environments
 **3.13.1** When using OSX or linux, consider installing dexbot in a virtual env so that it does not collide with other existing settings on your platform. Windows Users should try the Install Wizard but alternatively can install DEXBot on a Virtual Machine; using software like [VirtualBox](https://www.virtualbox.org) Also available for use with MacOS. 
+
 This also enables experimentation with different versions. See this guide for how to use a virtualenv: 
 - [Working with Python Virtual Environments ](https://realpython.com/courses/working-python-virtual-environments/)
 - [Python Virtual Environments, A Primer](https://realpython.com/python-virtual-environments-a-primer/)
 - [Installing Ubuntu to run DEXBot. Can be used on MacOS or Windows using VirtualBox](https://medium.com/@CryptoKong123/en-how-to-install-linux-ubuntu-16-04-and-then-dexbot-b6c7f5b38c63)
+
+on OSX currently I use at the same level as DEXBot code directory for python3.7: 
+$ python3 -m venv env
+$ source env/bin/activate
+$ cd DEXBot
+$ make clean; make install-user
 
 ## **3.14** Requirements.txt dependency issues
 The uptick module is dependent on 4 other modules which must be installed in the following order. Any incompatible requirement may cause both uptick wallet as well dexbot to be non-functional. 
