@@ -150,11 +150,23 @@ $ ~/.local/bin/dexbot-cli run
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
 
+For (CLI) installation update:
+
+```
+cd ~/dexbot
+git pull
+pip3 install -r requirements.txt
+pip3 install --user -e .
+```
+
+For (GUI) installation update:
+
 ```
 $ cd ~/dexbot
 $ git pull
 $ make install-user
 ```
+
 # 18.7 Using package
 
 ## 18.7.1 Installation
