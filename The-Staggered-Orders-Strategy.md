@@ -14,9 +14,7 @@
 
 * **22.1.1** **Mode**: mountain, neutral, valley, buy slope, or sell slope. Explained lower.
 
-* **22.1.2** **Spread**: Spread between your highest bid and lowest ask (%). 
-
-`Max. Spread` = `Spread + Increment`
+* **22.1.2** **Spread**: Spread between your highest bid and lowest ask (%). `Max. Spread = Spread + Increment`
 
 * **22.1.3** **Increment**: At which increments will orders be placed (%)
 
