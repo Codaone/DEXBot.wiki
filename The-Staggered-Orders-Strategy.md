@@ -18,9 +18,9 @@
 
 * **22.1.3** **Increment**: At which increments will orders be placed (%)
 
-* **22.1.4** **Lower bound**: How low do you expect the price to ever go? Buy orders will be placed from center price down to this price. Price of Quote asset as measured in Base asset.
+* **22.1.4** **Lower bound**: How low do you expect the price to ever go? Buy orders will be placed from center price down to this price. Price is measured in Quote/Base asset.
 
-* **22.1.5** **Upper bound**: How high do you expect price to ever reach? Sell orders will be placed from center price up to this price. Price of Quote asset as measured in Base asset.
+* **22.1.5** **Upper bound**: How high do you expect price to ever reach? Sell orders will be placed from center price up to this price. Price is measured in Quote/Base asset.
 
 * **22.1.5.1** **Allow instant fill**: When several orders fill and the price immediately returns, the bot will have to place orders that will likely fill instantly. 
 
