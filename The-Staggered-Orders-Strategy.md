@@ -69,7 +69,7 @@ min. profit = `(spread - increment) * account value * 1/(operational depth) * in
 
 **22.4.4.1** Then imagine that buy order at `95` was filled. The next sell order will be placed at price `101`. If it is also filled, the realized profit will be `101-95 = 6`
 
-**22.4.5** Note: on significant price movements non-slope modes can actually bring bigger profit than just usual `spread - increment`. This may happen because newly obtained liquidity from trades is distributed across ALL range, increasing far orders.
+**22.4.5** Note: on significant price movements non-slope modes can actually bring bigger profit than just usual `(spread - increment)`. This may happen because newly obtained liquidity from trades is distributed across ALL range, increasing far orders.
 
 ### 22.5 Filled orders
 
