@@ -14,7 +14,7 @@
 
 * **22.1.1** **Mode**: mountain, neutral, valley, buy slope, or sell slope. Explained lower.
 
-* **22.1.2** **Spread**: Spread between your highest bid and lowest ask (%)
+* **22.1.2** **Spread**: Spread between your highest bid and lowest ask (%). `Max. Spread` = `Spread + Increment`
 
 * **22.1.3** **Increment**: At which increments will orders be placed (%)
 
@@ -52,7 +52,11 @@
 
 **22.4.1** Increment is a distance between orders and spread is the distance between the highest buy orders and the lowest sell orders of the strategy.
 
-**22.4.2** The actual profit will not be equal to defined `spread` as you may think. The profit will be somewhere between `spread` and `spread - increment`. Why? Because the resulting profits is a combination of *spread trades* and *volatility trades*. 
+**22.4.2** The actual profit will not be equal to defined `spread` as you may think. The profit will be somewhere between `spread` and `(spread - increment)`. Why? Because the resulting profits is a combination of *spread trades* and *volatility trades*. 
+
+Spread as high as needed and increment as low as possible. 
+The the lowest increment for the highest return is limited by the the order size and order fee:
+min. profit = `(spread - increment) * account value * 1/(operational depth) * increment - order fee`
 
 **22.4.3** Lets take a look at a simple example to understand this:
 
