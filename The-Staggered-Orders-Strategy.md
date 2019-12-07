@@ -57,7 +57,7 @@
 Spread as high as needed and increment as low as possible. 
 The the lowest increment for the highest return is limited by the the order size and order fee:
 
-min. Profit = `(spread - increment) * account value * order size * increment - order fee`
+min. Profit = `(spread - increment) * order size - order fee`
 
 **22.4.3** Lets take a look at a simple example to understand this:
 
