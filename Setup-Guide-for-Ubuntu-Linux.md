@@ -56,6 +56,7 @@ $ sudo apt-get install python3-pip libssl-dev
 $ pip3 install pyyaml
 $ pip3 install uptick
 $ pip3 install tabulate
+$ sudo apt-get install git
 $ git clone https://github.com/Codaone/DEXBot.git dexbot
 $ cd dexbot
 $ pip3 install -r requirements.txt
