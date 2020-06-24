@@ -10,6 +10,7 @@
 
 **18.1.2.1** When running in a virtual environment using virtualenv tool or on a virtual private Server you may need to install PyQt5 manually. Type:
 ```
+$ sudo apt-get install python3-pip
 $ pip3 install --user pyqt5
 $ sudo apt-get install python3-pyqt5
 $ sudo apt-get install pyqt5-dev-tools
