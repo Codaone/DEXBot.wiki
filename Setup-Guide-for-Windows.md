@@ -1,6 +1,6 @@
 # 20.0 Setup Guide for Windows
 
-**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/Codaone/DEXBot/releases/tag/0.13.3
+**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/Codaone/DEXBot/releases/tag/0.24.2
 
 **20.1.1** For the most up-to-date version of the Installer, please view https://github.com/Codaone/DEXBot and scroll down the page to see the "Download the latest release for Windows, OSX and Linux from:...." link.
 
