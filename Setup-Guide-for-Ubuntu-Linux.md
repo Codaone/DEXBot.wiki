@@ -123,6 +123,20 @@ pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 ```
 $ python3 -m pip install alembic
 ```
+### 18.5 Post Installation
+'''
+pip3 uninstall bitshares==0.7.0
+pip3 install bitshares==0.5.1
+pip3 uninstall uptick==0.2.6
+pip3 install uptick==0.2.4
+pip3 uninstall yarl==1.6.3
+pip3 install yarl==1.1.0
+pip3 uninstall chardet==4.0.0
+pip3 install chardet==3.0.4
+
+mkdir -p .local/share/dexbot
+```
+
 ## 18.5 Running
 **18.5.1** To run with GUI Type the following command (without the $-sign) and press enter.
 ```
