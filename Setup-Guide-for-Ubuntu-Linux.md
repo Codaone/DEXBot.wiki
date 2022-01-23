@@ -127,19 +127,6 @@ $ python3 -m pip install alembic
 ```
 
 ### 18.5 Post Installation
-Install older packages:
-```
-pip3 uninstall bitshares
-pip3 install bitshares==0.5.1
-pip3 uninstall uptick
-pip3 install uptick==0.2.4
-pip3 uninstall yarl
-pip3 install yarl==1.1.0
-pip3 uninstall chardet
-pip3 install chardet==3.0.4
-pip3 uninstall websocket-client
-pip3 install websocket-client==0.57.0
-```
 Create missing folder:
 ```
 mkdir -p .local/share/dexbot
