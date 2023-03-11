@@ -2,7 +2,7 @@
 
 **20.1** DEXBot for Windows now has an Install Wizard. See the .exe file [here](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
-**20.2** Alternatively; you can either download a [package](https://github.com/Codaone/DEXBot/releases) or install from the command-line. 
+**20.2** Alternatively; you can either download a [Installer](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) or install from the command-line. 
 **20.2.1** If you want updates more often and quickly, take the command-line route. If you just want it as easily as possible download the package, which is recommended for the Windows users.
 
 **20.3** Supported Windows versions: 7, 8.1 and 10
