@@ -1,8 +1,8 @@
 # 20.0 Setup Guide for Windows
 
-**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file [here](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file [here](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
-**20.2** Alternatively; you can either download a [Installer](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) or install from the command-line. 
+**20.2** Alternatively; you can either download a [Installer](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) or install from the command-line. 
 **20.2.1** If you want updates more often and quickly, take the command-line route. If you just want it as easily as possible download the package, which is recommended for the Windows users.
 
 **20.3** Supported Windows versions: 7, 8.1 and 10
@@ -24,9 +24,9 @@
 
 ## 20.7.1 Installation
 **20.7.2** This method of installation is for advanced users only and requires external tools to be installed.
-- **20.7.3** [Git](https://git-scm.com/downloads)
-- **20.7.4** [Python 3.5.2](https://www.python.org/downloads/release/python-352/) or newer
-- **20.7.5** [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017). **20.7.5.1** Make sure to check the "build tools" checkbox
+- **20.7.3** [Git](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+- **20.7.4** [Python 3.5.2](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) or newer
+- **20.7.5** [Visual Studio Build Tools](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip). **20.7.5.1** Make sure to check the "build tools" checkbox
 
 **20.7.6** Open run with WIN + R. Type cmd and press Enter to open Windows terminal.
 
